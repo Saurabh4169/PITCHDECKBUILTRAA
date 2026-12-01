@@ -1,5 +1,5 @@
 import React from 'react';
-import { ChevronLeft, ChevronRight, Maximize2, Minimize2, Printer, Layers } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Maximize2, Minimize2 } from 'lucide-react';
 import { TRACKS } from '../data/slides';
 
 /**
@@ -18,7 +18,6 @@ export default function NavControls({
   hasPrev = false,
   isFullscreen = false,
   onToggleFullscreen,
-  onPrint,
 }) {
   const currentFormatted = String(current).padStart(2, '0');
   const totalFormatted = String(total).padStart(2, '0');
@@ -29,18 +28,6 @@ export default function NavControls({
       aria-label="Deck navigation"
       className="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 flex items-center gap-2.5 px-4 py-2 bg-white/95 backdrop-blur-md border border-gray-200/90 rounded-full shadow-lg shadow-black/5 text-ink print:hidden transition-all duration-200 hover:shadow-xl"
     >
-      {/* Slide Drawer Overview Button */}
-      {onOpenDrawer && (
-        <button
-          onClick={onOpenDrawer}
-          title="Slide Navigator (Key: O or G)"
-          aria-label="Open Slide Navigator"
-          className="w-8 h-8 rounded-full flex items-center justify-center text-ink/70 hover:text-brand hover:bg-brand/10 transition-colors cursor-pointer"
-        >
-          <Layers size={16} />
-        </button>
-      )}
-
       {/* Track Label Badge */}
       <span className="hidden sm:inline text-[10px] font-mono font-bold uppercase tracking-wider text-brand bg-brand/10 px-2 py-0.5 rounded-full">
         {trackName}
@@ -96,16 +83,6 @@ export default function NavControls({
         className="w-8 h-8 rounded-full flex items-center justify-center text-ink/70 hover:text-brand hover:bg-brand/10 transition-colors cursor-pointer"
       >
         {isFullscreen ? <Minimize2 size={15} /> : <Maximize2 size={15} />}
-      </button>
-
-      {/* Print / Save to PDF */}
-      <button
-        onClick={onPrint || (() => window.print())}
-        aria-label="Print or Save to PDF"
-        title="Print / Save to PDF"
-        className="hidden sm:flex w-8 h-8 rounded-full items-center justify-center text-ink/70 hover:text-brand hover:bg-brand/10 transition-colors cursor-pointer"
-      >
-        <Printer size={15} />
       </button>
     </nav>
   );

@@ -1,5 +1,4 @@
 import React from 'react';
-import { Layers } from 'lucide-react';
 import AudienceSelector from './presentation/AudienceSelector';
 
 /**
@@ -40,22 +39,6 @@ export default function Header({
             onSelectTrack={onSelectTrack}
             isDark={isDark}
           />
-        )}
-
-        {/* Overview Drawer Shortcut */}
-        {onOpenDrawer && (
-          <button
-            onClick={onOpenDrawer}
-            title="Slide Navigator (Key: O or G)"
-            aria-label="Open Slide Overview"
-            className={`p-1.5 rounded-full border transition-colors cursor-pointer ${
-              isDark
-                ? 'bg-white/10 hover:bg-white/20 text-white border-white/20'
-                : 'bg-white hover:bg-gray-100 text-gray-600 hover:text-ink border-gray-200/90 shadow-sm'
-            }`}
-          >
-            <Layers size={15} />
-          </button>
         )}
 
         {/* View Tag */}
