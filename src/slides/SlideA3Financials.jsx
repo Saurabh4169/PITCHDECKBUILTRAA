@@ -14,8 +14,8 @@ export default function SlideA3Financials({
   const levers = [
     {
       label: 'Revenue Engine',
-      value: 'Recurring SaaS',
-      note: 'Predictable monthly & annual contracts',
+      value: 'B2B ERP Licensing',
+      note: 'Proposed software plans scaled by sites & roles',
       icon: Repeat,
     },
     {
@@ -27,7 +27,7 @@ export default function SlideA3Financials({
     {
       label: 'Acquisition Funnel',
       value: 'Network-Led',
-      note: 'Directory profiles lower paid CAC',
+      note: 'Directory profiles lower paid marketing cost',
       icon: TrendingUp,
     },
     {
@@ -83,7 +83,7 @@ export default function SlideA3Financials({
             </span>
           </div>
           <h2 className="font-heading font-extrabold text-2xl sm:text-3xl md:text-4xl text-ink tracking-tight">
-            {data?.headline || 'Recurring SaaS subscriptions drive strong margins as site usage scales.'}
+            {data?.headline || 'A scalable cloud model designed to grow account value as site usage expands.'}
           </h2>
           <p className="font-sans text-xs sm:text-sm text-charcoal/80">
             {data?.subheadline || 'Built on a capital-efficient cloud architecture where each new site and module compounds account value.'}

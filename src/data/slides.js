@@ -337,49 +337,49 @@ export const DECK_CONTENT = {
       ],
     },
 
-    // 07. BUSINESS MODEL (CLEAN QUALITATIVE INVESTOR MONETIZATION)
+    // 07. BUSINESS MODEL (HONEST PROPOSED REVENUE ARCHITECTURE - NO INVENTED BILLING CYCLES)
     {
       slideNumber: 7,
       id: 'business-model',
       sectionTag: '07 / Business Model',
-      tag: 'INVESTOR • Dual-Engine Revenue',
-      headline: 'Builtraa combines recurring ERP subscriptions with marketplace revenue.',
+      tag: 'INVESTOR • Proposed Business Model',
+      headline: 'Two built engines designed to power software and marketplace revenue.',
       subheadline:
-        'A scalable monetization strategy pairing predictable B2B SaaS contracts with high-upside commercial directory tiers.',
-      viewTag: 'Investor View',
+        'Builtraa’s architecture supports B2B ERP licensing and public directory monetization—structured as proposed revenue options for commercial rollout.',
+      viewTag: 'Proposed Model',
       hideConfirmNote: true,
       streams: [
         {
           num: '01',
-          title: 'Tiered SaaS Subscriptions',
-          desc: 'Predictable monthly or annual recurring plans scaled by active project sites, user seats, or company tier.',
-          badge: 'Recurring SaaS',
+          title: 'Core ERP Software Licensing',
+          desc: 'License access to Builtraa’s 52 ERP modules scaled by active project sites, user roles, or company size.',
+          badge: 'Proposed Option',
         },
         {
           num: '02',
-          title: 'Modular Enterprise Licensing',
-          desc: 'Expand core Project ERP accounts into company-wide Material Management, GRN, and full HR/Payroll suites.',
-          badge: 'Expansion ACV',
+          title: 'Modular Suite Expansion',
+          desc: 'Onboard teams onto Project Controls first, then expand into Material/GRN, Fleet/IT Assets, and HR/Payroll.',
+          badge: 'Proposed Upsell',
         },
         {
           num: '03',
-          title: 'Builtraa Network Premium Tiers',
-          desc: 'Free contractor profiles drive directory volume; paid tiers unlock priority placement and verified badges.',
-          badge: 'Marketplace',
+          title: 'Builtraa Network Directory Tiers',
+          desc: 'Public contractor listings across 51 US regions with potential featured placement and verified profile upgrades.',
+          badge: 'Proposed Marketplace',
         },
         {
           num: '04',
-          title: 'Guided Enterprise Onboarding',
-          desc: 'Structured setup for 11-division cost codes, 17-role permissions, and multi-site rollouts.',
-          badge: 'Services',
+          title: 'Enterprise Setup & Onboarding',
+          desc: 'Structured configuration for 11-division cost codes, 17-role permissions, and multi-site rollouts.',
+          badge: 'Proposed Services',
         },
       ],
       sideCard: {
-        title: 'Capital-Efficient Growth',
-        desc: 'Builtraa Network acts as a low-CAC acquisition funnel into high-retention, multi-module ERP contracts.',
+        title: 'Dual-Engine Potential',
+        desc: 'Builtraa Network attracts construction firms publicly, creating a natural funnel into company-wide ERP adoption.',
         metrics: [
-          { label: 'Revenue Model', value: 'Recurring SaaS' },
-          { label: 'Expansion Path', value: 'Multi-Module' },
+          { label: 'Revenue Engines', value: 'ERP + Network' },
+          { label: 'Commercial Status', value: 'Proposed Options' },
         ],
       },
     },
@@ -431,9 +431,9 @@ export const DECK_CONTENT = {
       id: 'investor-gtm-roadmap',
       sectionTag: 'Go-to-Market & Roadmap',
       tag: 'INVESTOR • Growth Strategy',
-      headline: 'We acquire contractors via Network profiles and expand into ERP.',
+      headline: 'A clear path to win contractors and expand across every project.',
       subheadline:
-        'Combining direct B2B sales with organic subcontractor onboarding and a clear 3-stage product roadmap.',
+        'Combining direct sales with organic partner invites and a focused, three-stage product roadmap.',
     },
 
     // 09. ALTERNATIVES AND COMPETITION
@@ -472,55 +472,13 @@ export const DECK_CONTENT = {
       ],
     },
 
-    // 10. TEAM
-    {
-      slideNumber: 10,
-      id: 'team',
-      sectionTag: '10 / Team',
-      tag: 'INVESTOR • Leadership & Domain',
-      headline: 'Built by domain operators combining construction knowledge with cloud engineering.',
-      subheadline:
-        'A focused leadership team uniting hands-on jobsite operations with scalable SaaS product delivery.',
-      members: [
-        {
-          role: 'Founder & Executive Leadership',
-          focus: 'Strategy & Market Growth',
-          desc: 'Drives company vision, investor relations, and strategic commercial partnerships.',
-          slot: 'construction-pm-tablet',
-          badge: 'Data Room Bio',
-        },
-        {
-          role: 'Product & Cloud Engineering',
-          focus: '52-Module ERP & Network',
-          desc: 'Architected Builtraa’s Project, Material, HR, CAD Viewer, and Network systems.',
-          slot: 'engineers-meeting',
-          badge: 'Core Engineering',
-        },
-        {
-          role: 'Construction Operations',
-          focus: 'GCC & US Field Workflows',
-          desc: 'Aligns RFIs, submittals, EOTs, GRNs, and HR clearances to real site standards.',
-          slot: 'architects-blueprints',
-          badge: 'Domain Expertise',
-        },
-        {
-          role: 'Commercial & Growth',
-          focus: 'Contractor Onboarding & Scale',
-          desc: 'Leads B2B customer acquisition, onboarding, and regional marketplace liquidity.',
-          slot: 'commercial-building',
-          badge: 'GTM Execution',
-        },
-      ],
-      teamNote: 'Full executive biographies, credentials, and advisory board profiles available in the Investor Data Room.',
-    },
-
     // NEW INVESTOR SLIDE A3: FINANCIAL MODEL & UNIT ECONOMICS
     {
       componentKey: 'SlideA3Financials',
       id: 'investor-financials',
       sectionTag: 'Financial Model',
       tag: 'INVESTOR • Unit Economics',
-      headline: 'Recurring SaaS subscriptions drive strong margins as site usage scales.',
+      headline: 'A scalable cloud model designed to grow account value as site usage expands.',
       subheadline:
         'Built on a capital-efficient cloud architecture where each new site and module compounds account value.',
     },
@@ -530,10 +488,10 @@ export const DECK_CONTENT = {
       componentKey: 'SlideA4TheAsk',
       id: 'investor-the-ask',
       sectionTag: 'The Ask & Use of Funds',
-      tag: 'INVESTOR • Capital Partnership',
-      headline: 'Partnering with investors to scale a built construction platform.',
+      tag: 'INVESTOR • Investment Partnership',
+      headline: 'Partner with us to scale a ready, 52-module construction platform.',
       subheadline:
-        'Capital goes directly into commercializing a finished 52-module ERP and 51-region marketplace.',
+        'New capital directly fuels sales growth, mobile enhancements, and client onboarding.',
     },
 
     // 11. NEXT STEP
@@ -645,54 +603,54 @@ export const DECK_CONTENT = {
       slideNumber: 3,
       id: 'solution',
       sectionTag: '03 / The Solution',
-      tag: 'CORE • 52+ Live Modules',
-      headline: 'One connected system for projects, budgets, materials, HR, and hiring.',
+      tag: 'CORE • 52+ Live Tools',
+      headline: 'One connected platform for projects, budgets, materials, HR, and hiring.',
       subheadline:
-        'Give site engineers, storekeepers, HR, and management 52+ connected modules with instant Ctrl+K search and Super Admin permissions.',
+        'Replace scattered spreadsheets and chat apps with 52+ live tools—built for site engineers, storekeepers, HR, and management.',
       heroSlot: 'construction-pm-tablet',
       isProductMockup: false,
       callouts: [
         {
           num: '01',
-          badge: '14 Project Tools',
-          title: 'Schedules, RFIs & Punch Lists',
-          desc: 'WBS Gantt schedules (Import/Export), Tasks, Submittals, Transmittals, and RFIs with overdue tracking.',
+          badge: 'Project Tools',
+          title: 'Schedules & Tasks',
+          desc: 'Plan project timelines, assign daily site tasks, and track approvals without delays.',
         },
         {
           num: '02',
-          badge: '13 Log Trackers',
-          title: 'Complete Daily Site Logs',
-          desc: 'Log manpower, equipment, weather, safety & quality observations, delays, visitors, and overtime.',
+          badge: 'Field Tracking',
+          title: 'Daily Site Logs',
+          desc: 'Record daily workers, equipment, weather, safety checks, and progress in one place.',
         },
         {
           num: '03',
-          badge: 'Live Cost Control',
-          title: 'Budgets, Exposure & Variance',
-          desc: 'Track Original vs. Revised Budgets, Committed & Direct Costs, Forecasting, Snapshots, and Budget Lock.',
+          badge: 'Cost Control',
+          title: 'Live Project Budgets',
+          desc: 'Compare planned vs. actual spending in real time so projects stay on budget.',
         },
         {
           num: '04',
-          badge: '13 Supply Modules',
-          title: 'Material Requests to GRN',
-          desc: 'PM approval queue, vendor RFQs, Purchase Orders, Deliveries, GRN receipts, Inventory, and Bills.',
+          badge: 'Supply Chain',
+          title: 'Materials & Orders',
+          desc: 'Request site materials, get quick approvals, order from vendors, and log deliveries.',
         },
         {
           num: '05',
-          badge: '17 HR Modules',
-          title: 'HR, Attendance & Clearances',
-          desc: 'Site-wise attendance, Passport IN/OUT & 30-day visa alerts, multi-tier leave, loans, and payroll.',
+          badge: 'Workforce & HR',
+          title: 'HR & Payroll',
+          desc: 'Track site attendance, visa expiry alerts, staff leave, loans, and monthly payroll.',
         },
         {
           num: '06',
-          badge: '8 Admin + Network',
-          title: 'Admin, CAD Viewer & Hiring',
-          desc: 'Cost Codes, Tenders & CAD Viewer, Vehicles, IT Assets—plus 51-region US contractor search.',
+          badge: 'Admin & Network',
+          title: 'Drawings & Hiring',
+          desc: 'View site drawings, track company vehicles, and hire vetted local contractors.',
         },
       ],
       stats: [
-        { label: 'Connected ERP Tools', value: '52+ Modules', confirmed: true },
-        { label: 'Daily Log Categories', value: '13 Trackers', confirmed: true },
-        { label: 'Global Search & Access', value: 'Ctrl+K • RBAC', confirmed: true },
+        { label: 'All-in-One Tools', value: '52+ Modules', confirmed: true },
+        { label: 'Daily Field Reports', value: '13 Site Logs', confirmed: true },
+        { label: 'Role-Based Access', value: 'Fast Search', confirmed: true },
       ],
     },
 

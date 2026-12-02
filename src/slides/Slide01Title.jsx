@@ -67,12 +67,18 @@ export default function Slide01Title({
             </span>
           </div>
 
-          {/* Builtraa Logo */}
-          <div className="pt-0.5">
+          {/* Builtraa + UXDLab Logos */}
+          <div className="pt-0.5 flex items-center gap-4">
             <img
               src="/logo.png"
               alt="Builtraa"
               className="h-12 sm:h-14 md:h-16 w-auto object-contain"
+            />
+            <div className="w-[1px] h-8 bg-gray-300" />
+            <img
+              src="/uxdlab-logo.png"
+              alt="UXDLab"
+              className="h-7 sm:h-8 md:h-9 w-auto object-contain"
             />
           </div>
 

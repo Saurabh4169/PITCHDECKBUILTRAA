@@ -6,7 +6,7 @@ import { Target, Network, Layers, Rocket, CheckCircle2 } from 'lucide-react';
 export default function SlideA2GtmRoadmap({
   data,
   slideNumber = 10,
-  totalSlides = 15,
+  totalSlides = 14,
   currentTrack = 'investor',
   onSelectTrack,
   onOpenDrawer,
@@ -14,50 +14,50 @@ export default function SlideA2GtmRoadmap({
   const gtmSteps = [
     {
       num: '01',
-      title: 'Direct Contractor Wedge',
-      desc: 'Target mid-market general contractors who need fast project, material, and workforce control.',
+      title: 'Direct Contractor Outreach',
+      desc: 'Partner with mid-market general contractors seeking unified control over sites, materials, and teams.',
       icon: Target,
     },
     {
       num: '02',
-      title: 'Organic Network Pull',
-      desc: 'Contractors invite consultants, suppliers, and trades onto projects—growing directory density.',
+      title: 'Partner-Led Network Growth',
+      desc: 'Each active project brings consultants, suppliers, and subcontractors onto Builtraa naturally.',
       icon: Network,
     },
     {
       num: '03',
-      title: 'Multi-Module Expansion',
-      desc: 'Expand single-project teams into company-wide HR, Payroll, Procurement, and Asset tracking.',
+      title: 'Company-Wide Expansion',
+      desc: 'Transition single-project clients into full-suite adoption across HR, Payroll, and Procurement.',
       icon: Layers,
     },
   ];
 
   const roadmap = [
     {
-      phase: 'Now • Built',
-      title: '52-Module ERP + 51-Region US Network',
+      phase: 'Phase 1 • Built Today',
+      title: '52-Module ERP & US Directory',
       items: [
-        '14 Project Tools, 13 Daily Logs, Division Budgets & Lock',
-        '13 Material/GRN Modules & 17 HR/Payroll/Visa Modules',
-        'DWG/DXF CAD Viewer & Public US Contractor Map',
+        'Complete Project Controls, 13 Daily Logs & Budget Lock',
+        'Full Material/GRN Supply Chain & 17 HR/Payroll Modules',
+        'In-Browser CAD Viewer & 51-Region US Contractor Map',
       ],
     },
     {
-      phase: 'Next • Scale',
-      title: 'Mobile Field & Accounting Bridges',
+      phase: 'Phase 2 • Near-Term',
+      title: 'Mobile Field & Accounting Sync',
       items: [
-        'Offline-ready mobile site logs & punch list capture',
-        'Direct accounting software & regional payroll exports',
-        'Automated vendor RFQ bid comparison matrices',
+        'Offline-ready mobile app for site logs and punch lists',
+        'Direct accounting exports and regional payroll compliance',
+        'Automated side-by-side supplier quote comparisons',
       ],
     },
     {
-      phase: 'Future • Expand',
-      title: 'Global Marketplace Liquidity',
+      phase: 'Phase 3 • Long-Term',
+      title: 'Global Network Expansion',
       items: [
-        'Expand Builtraa Network coverage into GCC & global hubs',
-        'Cross-project delay & cost-variance intelligence',
-        'Enterprise multi-entity consolidation & API ecosystem',
+        'Extend Builtraa Network into GCC and global building hubs',
+        'Cross-project insights for schedule and budget forecasting',
+        'Multi-company enterprise controls and open integrations',
       ],
     },
   ];
@@ -86,10 +86,10 @@ export default function SlideA2GtmRoadmap({
             </span>
           </div>
           <h2 className="font-heading font-extrabold text-2xl sm:text-3xl md:text-4xl text-ink tracking-tight">
-            {data?.headline || 'We acquire contractors via Network profiles and expand into ERP.'}
+            {data?.headline || 'A clear path to win contractors and expand across every project.'}
           </h2>
           <p className="font-sans text-xs sm:text-sm text-charcoal/80">
-            {data?.subheadline || 'Combining direct B2B sales with organic subcontractor onboarding and a clear 3-stage product roadmap.'}
+            {data?.subheadline || 'Combining direct sales with organic partner invites and a focused, three-stage product roadmap.'}
           </p>
         </motion.div>
 
@@ -107,7 +107,7 @@ export default function SlideA2GtmRoadmap({
               >
                 <div className="flex items-center justify-between mb-2">
                   <span className="font-mono text-xs font-bold text-brand bg-brand/10 px-2.5 py-0.5 rounded-full">
-                    GTM {step.num}
+                    Step {step.num}
                   </span>
                   <Icon size={16} className="text-brand" />
                 </div>

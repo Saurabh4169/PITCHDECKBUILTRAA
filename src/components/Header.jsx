@@ -16,23 +16,25 @@ export default function Header({
 }) {
   return (
     <header className={`relative z-30 flex items-center justify-between w-full h-14 flex-shrink-0 px-6 sm:px-10 pt-4 select-none ${className}`}>
-      {/* Top Left: Real Builtraa Brand Logo */}
-      <div className="flex items-center gap-4">
+      {/* Top Left: Builtraa + UXDLab Brand Logos */}
+      <div className="flex items-center gap-3 sm:gap-4">
         <img
           src="/logo.png"
           alt="Builtraa Logo"
           className="h-8 sm:h-9 w-auto object-contain cursor-pointer transition-transform hover:scale-105"
           onClick={() => { window.location.hash = '#track=all&slide=1'; }}
         />
-        <div className="hidden md:block w-[1px] h-4 bg-gray-200" />
-        <span className="hidden md:inline font-mono text-xs text-gray-400 font-semibold uppercase tracking-wider">
-          Construction Tech Platform
-        </span>
+        <div className="w-[1px] h-4 bg-gray-300" />
+        <img
+          src="/uxdlab-logo.png"
+          alt="UXDLab Logo"
+          className="h-5 sm:h-6 w-auto object-contain cursor-pointer transition-transform hover:scale-105"
+          onClick={() => { window.location.hash = '#track=all&slide=1'; }}
+        />
       </div>
 
-      {/* Top Right: Track Selector + View Tag + Overview Drawer Button + Window Dots */}
+      {/* Top Right: Executive Track Switcher */}
       <div className="flex items-center gap-3">
-        {/* Audience Track Switcher */}
         {onSelectTrack && (
           <AudienceSelector
             currentTrack={currentTrack}
@@ -40,28 +42,6 @@ export default function Header({
             isDark={isDark}
           />
         )}
-
-        {/* View Tag */}
-        {viewTag && (
-          <span className={`hidden sm:inline text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full border ${
-            isDark 
-              ? 'bg-white/10 text-white border-white/20' 
-              : 'bg-brand/10 text-brand border-brand/20'
-          }`}>
-            {viewTag}
-          </span>
-        )}
-
-        {/* Signature Window Dots in Accent Color */}
-        <div className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-full border ${
-          isDark 
-            ? 'bg-white/10 border-white/20' 
-            : 'bg-brand/[0.08] border-brand/20'
-        }`}>
-          <span className={`w-2 h-2 rounded-full ${isDark ? 'bg-white' : 'bg-brand'}`} />
-          <span className={`w-2 h-2 rounded-full ${isDark ? 'bg-white/70' : 'bg-brand/70'}`} />
-          <span className={`w-2 h-2 rounded-full ${isDark ? 'bg-white/40' : 'bg-brand/40'}`} />
-        </div>
       </div>
     </header>
   );

@@ -1,6 +1,5 @@
 import React from 'react';
 import { ChevronLeft, ChevronRight, Maximize2, Minimize2 } from 'lucide-react';
-import { TRACKS } from '../data/slides';
 
 /**
  * Minimalist Floating Navigation Controls
@@ -21,20 +20,12 @@ export default function NavControls({
 }) {
   const currentFormatted = String(current).padStart(2, '0');
   const totalFormatted = String(total).padStart(2, '0');
-  const trackName = TRACKS[currentTrack]?.tag || 'Full Deck';
 
   return (
     <nav
       aria-label="Deck navigation"
       className="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 flex items-center gap-2.5 px-4 py-2 bg-white/95 backdrop-blur-md border border-gray-200/90 rounded-full shadow-lg shadow-black/5 text-ink print:hidden transition-all duration-200 hover:shadow-xl"
     >
-      {/* Track Label Badge */}
-      <span className="hidden sm:inline text-[10px] font-mono font-bold uppercase tracking-wider text-brand bg-brand/10 px-2 py-0.5 rounded-full">
-        {trackName}
-      </span>
-
-      <div className="w-[1px] h-4 bg-gray-200" />
-
       {/* Previous Button */}
       <button
         onClick={onPrev}

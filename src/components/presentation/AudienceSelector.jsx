@@ -1,10 +1,9 @@
 import React from 'react';
-import { Briefcase, Sparkles } from 'lucide-react';
 import { TRACKS } from '../../data/slides';
 
 /**
  * AudienceSelector Component
- * Modern 1-click segmented switch between Investor Deck and Sales Deck.
+ * Sleek executive segmented switch between Investor Deck and Sales Deck.
  */
 export default function AudienceSelector({ currentTrack = 'sales', onSelectTrack, isDark = false }) {
   const tracks = [TRACKS.investor, TRACKS.sales];
@@ -13,15 +12,14 @@ export default function AudienceSelector({ currentTrack = 'sales', onSelectTrack
     <div
       className={`inline-flex items-center p-1 rounded-full border transition-all ${
         isDark
-          ? 'bg-white/10 border-white/20'
-          : 'bg-gray-100/90 border-gray-200/90 shadow-inner'
+          ? 'bg-white/10 border-white/20 backdrop-blur-md'
+          : 'bg-white/95 border-gray-200/90 shadow-[0_2px_10px_rgba(15,23,42,0.05)] backdrop-blur-md'
       }`}
       role="tablist"
       aria-label="Presentation Track"
     >
       {tracks.map((t) => {
         const isActive = currentTrack === t.id;
-        const Icon = t.id === 'investor' ? Briefcase : Sparkles;
 
         return (
           <button
@@ -29,15 +27,21 @@ export default function AudienceSelector({ currentTrack = 'sales', onSelectTrack
             role="tab"
             aria-selected={isActive}
             onClick={() => onSelectTrack && onSelectTrack(t.id)}
-            className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-heading font-bold transition-all duration-200 cursor-pointer ${
+            className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-[11px] font-heading font-semibold tracking-wide transition-all duration-200 cursor-pointer ${
               isActive
-                ? 'bg-brand text-white shadow-sm shadow-brand/25'
+                ? isDark
+                  ? 'bg-white text-ink shadow-xs'
+                  : 'bg-ink text-white shadow-xs'
                 : isDark
-                ? 'text-white/75 hover:text-white'
-                : 'text-gray-600 hover:text-ink'
+                ? 'text-white/70 hover:text-white'
+                : 'text-gray-500 hover:text-ink'
             }`}
           >
-            <Icon size={12} />
+            <span
+              className={`w-1.5 h-1.5 rounded-full transition-colors ${
+                isActive ? 'bg-brand' : 'bg-gray-300'
+              }`}
+            />
             <span>{t.label}</span>
           </button>
         );
