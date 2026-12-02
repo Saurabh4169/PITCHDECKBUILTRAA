@@ -15,15 +15,15 @@ export default function Footer({
   const pagePadded = String(currentPage).padStart(2, '0');
 
   return (
-    <footer className={`relative z-30 w-full flex flex-col justify-end px-8 pb-4 flex-shrink-0 select-none ${className}`}>
+    <footer className={`relative z-30 w-full flex flex-col justify-end px-4 sm:px-8 pb-3 sm:pb-4 flex-shrink-0 select-none ${className}`}>
       {/* Footer Text Row */}
-      <div className={`flex items-center justify-between text-[11px] font-mono ${
+      <div className={`flex items-center justify-between text-[10px] sm:text-[11px] font-mono ${
         isDark ? 'text-white/60' : 'text-muted'
       }`}>
         <div className="flex items-center gap-2">
           <span>Builtraa Inc.</span>
-          <span>•</span>
-          <span>Construction Project Delivery & Network</span>
+          <span className="hidden sm:inline">•</span>
+          <span className="hidden sm:inline">Construction Project Delivery & Network</span>
         </div>
 
         <div className="font-bold">

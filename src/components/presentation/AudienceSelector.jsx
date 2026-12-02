@@ -27,7 +27,7 @@ export default function AudienceSelector({ currentTrack = 'sales', onSelectTrack
             role="tab"
             aria-selected={isActive}
             onClick={() => onSelectTrack && onSelectTrack(t.id)}
-            className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-[11px] font-heading font-semibold tracking-wide transition-all duration-200 cursor-pointer ${
+            className={`inline-flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-[11px] font-heading font-semibold tracking-wide transition-all duration-200 cursor-pointer whitespace-nowrap ${
               isActive
                 ? isDark
                   ? 'bg-white text-ink shadow-xs'

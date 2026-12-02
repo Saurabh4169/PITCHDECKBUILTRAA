@@ -104,8 +104,8 @@ export function useDeck(allSlideComponents = [], componentMap = {}) {
     return () => window.removeEventListener('hashchange', handleHashChange);
   }, [currentTrack, currentTrackIndex, totalSlides]);
 
-  // Switch track (keeps current slide index if valid so users can compare)
-  const setTrack = useCallback((newTrack, targetIndex = null) => {
+  // Switch track (always starts at Page 1 unless a specific targetIndex is passed)
+  const setTrack = useCallback((newTrack, targetIndex = 0) => {
     if (TRACKS[newTrack]) {
       setCurrentTrack(newTrack);
       if (typeof targetIndex === 'number') {

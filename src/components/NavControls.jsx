@@ -1,15 +1,16 @@
 import React from 'react';
-import { ChevronLeft, ChevronRight, Maximize2, Minimize2 } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Maximize2, Minimize2, Home } from 'lucide-react';
 
 /**
  * Minimalist Floating Navigation Controls
  * Positioned cleanly at the bottom without blocking slide content.
- * Includes Prev/Next, Page Counter, Slide Drawer toggle, Fullscreen, and Print.
+ * Includes Home, Prev/Next, Page Counter, and Fullscreen.
  */
 export default function NavControls({
   current = 1,
   total = 18,
   currentTrack = 'all',
+  onHome,
   onNext,
   onPrev,
   onOpenDrawer,
@@ -24,8 +25,24 @@ export default function NavControls({
   return (
     <nav
       aria-label="Deck navigation"
-      className="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 flex items-center gap-2.5 px-4 py-2 bg-white/95 backdrop-blur-md border border-gray-200/90 rounded-full shadow-lg shadow-black/5 text-ink print:hidden transition-all duration-200 hover:shadow-xl"
+      className="fixed bottom-3 sm:bottom-4 left-1/2 -translate-x-1/2 z-50 flex items-center gap-1.5 sm:gap-2.5 px-3 sm:px-4 py-1.5 sm:py-2 bg-white/95 backdrop-blur-md border border-gray-200/90 rounded-full shadow-lg shadow-black/5 text-ink print:hidden transition-all duration-200 hover:shadow-xl"
     >
+      {/* Home Button (Go to Page 1) */}
+      <button
+        onClick={onHome}
+        aria-label="Home (Page 1)"
+        title="Go to Home (Page 1)"
+        className={`w-8 h-8 rounded-full flex items-center justify-center transition-colors cursor-pointer ${
+          current === 1
+            ? 'text-brand bg-brand/10'
+            : 'text-ink/70 hover:text-brand hover:bg-brand/10'
+        }`}
+      >
+        <Home size={15} strokeWidth={2.2} />
+      </button>
+
+      <div className="w-[1px] h-4 bg-gray-200" />
+
       {/* Previous Button */}
       <button
         onClick={onPrev}

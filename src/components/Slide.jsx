@@ -33,7 +33,7 @@ export default function Slide({
 
   return (
     <section
-      className={`slide-stage relative w-full h-full min-h-screen flex flex-col justify-between overflow-y-auto lg:overflow-hidden select-none ${bgStyles} ${className}`}
+      className={`slide-stage relative w-full h-full min-h-[100dvh] lg:min-h-screen flex flex-col justify-between overflow-y-auto lg:overflow-hidden select-none ${bgStyles} ${className}`}
       aria-label={`Slide ${page} of ${totalPages}`}
     >
       {/* Blueprint Grid Lines & Faint Dot Background */}
@@ -80,7 +80,7 @@ export default function Slide({
           {children}
         </main>
       ) : (
-        <main className="relative z-20 flex-1 flex flex-col justify-center px-6 sm:px-12 md:px-16 lg:px-20 my-auto w-full max-w-7xl mx-auto py-2 sm:py-4">
+        <main className="relative z-20 flex-1 flex flex-col justify-center px-4 sm:px-10 md:px-14 lg:px-20 my-auto w-full max-w-7xl mx-auto py-3 pb-20 lg:py-4 lg:pb-4">
           {children}
         </main>
       )}

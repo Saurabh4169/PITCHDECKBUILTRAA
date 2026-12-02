@@ -48,7 +48,7 @@ export default function Deck({ deckControls }) {
 
   return (
     <div
-      className="deck-viewport relative w-screen h-screen min-h-screen bg-white flex flex-col overflow-hidden select-none"
+      className="deck-viewport relative w-screen h-[100dvh] min-h-[100dvh] bg-white flex flex-col overflow-hidden select-none"
       onTouchStart={deckControls.handleTouchStart}
       onTouchEnd={deckControls.handleTouchEnd}
     >
@@ -75,6 +75,7 @@ export default function Deck({ deckControls }) {
         total={deckControls.totalSlides}
         currentTrack={deckControls.currentTrack}
         onSelectTrack={deckControls.setTrack}
+        onHome={() => deckControls.goToSlide(0)}
         onNext={deckControls.nextSlide}
         onPrev={deckControls.prevSlide}
         onOpenDrawer={() => deckControls.setIsDrawerOpen(true)}

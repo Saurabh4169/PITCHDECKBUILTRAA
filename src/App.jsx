@@ -67,7 +67,7 @@ export default function App() {
   const deckControls = useDeck(CORE_SLIDES, COMPONENT_MAP);
 
   return (
-    <div className="w-screen h-screen bg-white text-ink font-sans antialiased overflow-hidden selection:bg-brand selection:text-white">
+    <div className="w-screen h-[100dvh] min-h-[100dvh] bg-white text-ink font-sans antialiased overflow-hidden selection:bg-brand selection:text-white">
       <Deck deckControls={deckControls} />
     </div>
   );
