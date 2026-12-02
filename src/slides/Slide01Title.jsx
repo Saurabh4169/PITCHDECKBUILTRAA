@@ -23,23 +23,11 @@ export default function Slide01Title({
 
   return (
     <section
-      className="slide-stage relative w-full h-full min-h-screen flex flex-col justify-between overflow-hidden select-none bg-white text-ink"
+      className="slide-stage relative w-full h-full min-h-[100dvh] lg:min-h-screen flex flex-col justify-between overflow-y-auto lg:overflow-hidden select-none bg-white text-ink"
       aria-label={`Slide ${slideNumber} of ${totalSlides}`}
     >
-      {/* FULL-PAGE SEAMLESS WHITE-BACKGROUND ENGINEER IMAGE (NO DIVIDING LINE) */}
-      <div className="absolute inset-0 pointer-events-none overflow-hidden">
-        <motion.img
-          src="/images/engineer-white-hero.jpg"
-          alt="Construction Engineer holding hard hat"
-          initial={{ scale: 1.05, opacity: 0.92 }}
-          animate={{ scale: 1, opacity: 1 }}
-          transition={{ duration: 8, ease: 'easeOut' }}
-          className="w-full h-full object-cover object-right"
-        />
-        {/* Seamless white fade on the left so text is razor-sharp with zero division */}
-        <div className="hidden lg:block absolute inset-0 bg-gradient-to-r from-white via-white/80 via-45% to-transparent" />
-        <div className="lg:hidden absolute inset-0 bg-gradient-to-t from-white/95 via-white/85 to-white/60" />
-      </div>
+      {/* Subtle Blueprint Grid Background */}
+      <div className="absolute inset-0 pointer-events-none bg-blueprint-grid opacity-60" />
 
       {/* Top Header Bar */}
       <div className="relative z-30">
@@ -51,14 +39,15 @@ export default function Slide01Title({
         />
       </div>
 
-      {/* Main Content Area (Left-aligned over pure seamless white space) */}
-      <main className="relative z-20 flex-1 flex flex-col justify-center px-6 sm:px-12 md:px-16 lg:px-20 w-full max-w-7xl mx-auto">
-        <motion.div
-          className="max-w-xl lg:max-w-2xl space-y-5"
-          initial={{ opacity: 0, x: -25 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-        >
+      {/* Main Content Area: Left Editorial + Right Middle Product Mockup */}
+      <main className="relative z-20 flex-1 flex items-center px-4 sm:px-10 md:px-14 lg:px-16 w-full max-w-7xl mx-auto py-4 pb-20 lg:pb-4">
+        <div className="w-full grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <motion.div
+            className="lg:col-span-5 space-y-5"
+            initial={{ opacity: 0, x: -25 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+          >
           {/* Section Eyebrow */}
           <div className="inline-flex items-center gap-2">
             <span className="h-2.5 w-2.5 rounded-full bg-brand animate-pulse" />
@@ -170,7 +159,22 @@ export default function Slide01Title({
               );
             })}
           </div>
-        </motion.div>
+          </motion.div>
+
+          {/* Right Middle: Reduced Size & Shifted Further Right */}
+          <motion.div
+            className="lg:col-span-7 flex items-center justify-end lg:translate-x-12 xl:translate-x-20"
+            initial={{ opacity: 0, x: 25, scale: 0.97 }}
+            animate={{ opacity: 1, x: 0, scale: 1 }}
+            transition={{ duration: 0.55, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+          >
+            <img
+              src="/images/hero-devices-clean.png"
+              alt="Builtraa ERP Web and Mobile Platform"
+              className="w-full max-w-[420px] lg:max-w-[520px] h-auto object-contain drop-shadow-[0_20px_40px_rgba(15,23,42,0.09)]"
+            />
+          </motion.div>
+        </div>
       </main>
 
       {/* Bottom Footer Bar */}
