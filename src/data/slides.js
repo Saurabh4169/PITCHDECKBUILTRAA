@@ -204,7 +204,7 @@ export const DECK_CONTENT = {
     {
       componentKey: 'SlideA1ProductProof',
       id: 'investor-product-proof',
-      sectionTag: 'Product Proof',
+      sectionTag: '05 / Product Proof',
       tag: 'INVESTOR • Built Platform',
       headline: 'Live software spans project controls, procurement, HR, and hiring.',
       subheadline:
@@ -215,7 +215,7 @@ export const DECK_CONTENT = {
     {
       slideNumber: 5,
       id: 'key-benefits',
-      sectionTag: '05 / Key Benefits',
+      sectionTag: '06 / Key Benefits',
       tag: 'INVESTOR • Value & Retention',
       headline: 'Six operational outcomes driving adoption, retention, and expansion.',
       subheadline:
@@ -288,7 +288,7 @@ export const DECK_CONTENT = {
     {
       slideNumber: 6,
       id: 'who-it-serves',
-      sectionTag: '06 / Who It Serves',
+      sectionTag: '07 / Who It Serves',
       tag: 'CORE • All 17 Roles + Partners',
       headline: 'Dedicated tools for every role—from site foremen to managing directors.',
       subheadline:
@@ -341,7 +341,7 @@ export const DECK_CONTENT = {
     {
       slideNumber: 7,
       id: 'business-model',
-      sectionTag: '07 / Business Model',
+      sectionTag: '08 / Business Model',
       tag: 'INVESTOR • Proposed Business Model',
       headline: 'Two built engines designed to power software and marketplace revenue.',
       subheadline:
@@ -388,7 +388,7 @@ export const DECK_CONTENT = {
     {
       slideNumber: 8,
       id: 'proof',
-      sectionTag: '08 / Market & Traction',
+      sectionTag: '09 / Market & Traction',
       tag: 'INVESTOR • Market Opportunity',
       headline: 'A built, 52-module platform targeting digitizing GCC and US construction.',
       subheadline:
@@ -429,7 +429,7 @@ export const DECK_CONTENT = {
     {
       componentKey: 'SlideMarketOpportunity',
       id: 'investor-market-opportunity',
-      sectionTag: 'Market Opportunity',
+      sectionTag: '10 / Market Opportunity',
       tag: 'INVESTOR • TAM / SAM / SOM',
       viewTag: 'Market Opportunity',
       headline: 'Market Opportunity',
@@ -441,7 +441,7 @@ export const DECK_CONTENT = {
     {
       componentKey: 'SlideA2GtmRoadmap',
       id: 'investor-gtm-roadmap',
-      sectionTag: 'Go-to-Market & Roadmap',
+      sectionTag: '11 / Go-to-Market & Roadmap',
       tag: 'INVESTOR • Growth Strategy',
       headline: 'A clear path to win contractors and expand across every project.',
       subheadline:
@@ -452,7 +452,7 @@ export const DECK_CONTENT = {
     {
       slideNumber: 9,
       id: 'alternatives',
-      sectionTag: '09 / Alternatives',
+      sectionTag: '12 / Alternatives',
       tag: 'CORE • Competitive Landscape',
       headline: 'Teams today juggle spreadsheets, WhatsApp, and disconnected point software.',
       subheadline:
@@ -488,7 +488,7 @@ export const DECK_CONTENT = {
     {
       componentKey: 'SlideA3Financials',
       id: 'investor-financials',
-      sectionTag: 'Financial Model',
+      sectionTag: '13 / Financial Model',
       tag: 'INVESTOR • Unit Economics',
       headline: 'A scalable cloud model designed to grow account value as site usage expands.',
       subheadline:
@@ -499,7 +499,7 @@ export const DECK_CONTENT = {
     {
       componentKey: 'SlideA4TheAsk',
       id: 'investor-the-ask',
-      sectionTag: 'The Ask & Use of Funds',
+      sectionTag: '14 / The Ask & Use of Funds',
       tag: 'INVESTOR • Investment Partnership',
       headline: 'Partner with us to scale a ready, 52-module construction platform.',
       subheadline:
@@ -510,7 +510,7 @@ export const DECK_CONTENT = {
     {
       slideNumber: 11,
       id: 'next-step',
-      sectionTag: '11 / Next Step',
+      sectionTag: '15 / Next Step',
       tag: 'CORE • Book Demo or Discuss Investment',
       headline: 'Discuss partnering on growth or see the live platform.',
       subheadline:
@@ -716,7 +716,7 @@ export const DECK_CONTENT = {
     {
       componentKey: 'SlideB1ProjectProcurement',
       id: 'sales-project-procurement',
-      sectionTag: 'Project & Material Walkthrough',
+      sectionTag: '05 / Project & Material Walkthrough',
       tag: 'CUSTOMER • Core ERP',
       headline: 'Keep daily logs, RFIs, materials, and GRNs on one screen.',
     },
@@ -725,7 +725,7 @@ export const DECK_CONTENT = {
     {
       componentKey: 'SlideB2HrNetwork',
       id: 'sales-hr-network',
-      sectionTag: 'HR, Admin & Network',
+      sectionTag: '06 / HR, Admin & Network',
       tag: 'CUSTOMER • Workforce & Hiring',
       headline: 'Automate HR payroll internally and source contractors publicly.',
     },
@@ -734,7 +734,7 @@ export const DECK_CONTENT = {
     {
       slideNumber: 5,
       id: 'key-benefits',
-      sectionTag: '05 / Key Benefits',
+      sectionTag: '07 / Key Benefits',
       tag: 'CUSTOMER • Practical Outcomes',
       headline: 'Six practical outcomes your site, store, HR, and finance teams gain.',
       subheadline:
@@ -807,7 +807,7 @@ export const DECK_CONTENT = {
     {
       slideNumber: 6,
       id: 'who-it-serves',
-      sectionTag: '06 / Who It Serves',
+      sectionTag: '08 / Who It Serves',
       tag: 'CORE • All 17 Roles + Partners',
       headline: 'Dedicated tools for every role—from site foremen to managing directors.',
       subheadline:
@@ -860,7 +860,7 @@ export const DECK_CONTENT = {
     {
       slideNumber: 7,
       id: 'business-model',
-      sectionTag: '07 / Business Model',
+      sectionTag: '09 / Business Model',
       tag: 'CUSTOMER • Flexible Adoption',
       headline: 'Adopt what your sites need today and scale as your business grows.',
       subheadline:
@@ -907,7 +907,7 @@ export const DECK_CONTENT = {
     {
       slideNumber: 8,
       id: 'proof',
-      sectionTag: '08 / Product Proof',
+      sectionTag: '10 / Product Proof',
       tag: 'CUSTOMER • Live Capabilities',
       headline: 'See how every department stays connected from day one to handover.',
       subheadline:
@@ -943,7 +943,7 @@ export const DECK_CONTENT = {
     {
       componentKey: 'SlideB3UseCaseSecurity',
       id: 'sales-use-case-security',
-      sectionTag: 'Use Cases & Security',
+      sectionTag: '11 / Use Cases & Security',
       tag: 'CUSTOMER • Real Applications + RBAC',
       headline: 'Built for every project type—protected by role-based access control.',
       subheadline:
@@ -954,7 +954,7 @@ export const DECK_CONTENT = {
     {
       slideNumber: 9,
       id: 'alternatives',
-      sectionTag: '09 / Alternatives',
+      sectionTag: '12 / Alternatives',
       tag: 'CORE • Today vs. Builtraa',
       headline: 'Teams today juggle spreadsheets, WhatsApp, and disconnected point software.',
       subheadline:
@@ -990,7 +990,7 @@ export const DECK_CONTENT = {
     {
       componentKey: 'SlideB4OnboardingFaq',
       id: 'sales-onboarding-faq',
-      sectionTag: 'Onboarding & FAQ',
+      sectionTag: '13 / Onboarding & FAQ',
       tag: 'CUSTOMER • Smooth Rollout',
       headline: 'Go live without disrupting active jobsites—answers to key questions.',
     },
@@ -999,7 +999,7 @@ export const DECK_CONTENT = {
     {
       slideNumber: 11,
       id: 'next-step',
-      sectionTag: '11 / Next Step',
+      sectionTag: '14 / Next Step',
       tag: 'CORE • Book Your Demo',
       headline: 'See Builtraa running on your real construction workflow.',
       subheadline:
