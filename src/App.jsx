@@ -20,6 +20,7 @@ import SlideA1ProductProof from './slides/SlideA1ProductProof';
 import SlideA2GtmRoadmap from './slides/SlideA2GtmRoadmap';
 import SlideA3Financials from './slides/SlideA3Financials';
 import SlideA4TheAsk from './slides/SlideA4TheAsk';
+import SlideMarketOpportunity from './slides/SlideMarketOpportunity';
 
 // 4 New Sales Deck Slides
 import SlideB1ProjectProcurement from './slides/SlideB1ProjectProcurement';
@@ -57,6 +58,7 @@ const COMPONENT_MAP = {
   SlideA2GtmRoadmap,
   SlideA3Financials,
   SlideA4TheAsk,
+  SlideMarketOpportunity,
   SlideB1ProjectProcurement,
   SlideB2HrNetwork,
   SlideB3UseCaseSecurity,

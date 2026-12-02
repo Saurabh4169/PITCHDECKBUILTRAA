@@ -425,6 +425,18 @@ export const DECK_CONTENT = {
       },
     },
 
+    // NEW INVESTOR SLIDE: MARKET OPPORTUNITY (TAM / SAM / SOM CONCENTRIC DIAGRAM)
+    {
+      componentKey: 'SlideMarketOpportunity',
+      id: 'investor-market-opportunity',
+      sectionTag: 'Market Opportunity',
+      tag: 'INVESTOR • TAM / SAM / SOM',
+      viewTag: 'Market Opportunity',
+      headline: 'Market Opportunity',
+      subheadline:
+        'Construction firms across the US and GCC are actively replacing fragmented spreadsheets and chat apps with unified cloud platforms.',
+    },
+
     // NEW INVESTOR SLIDE A2: GO-TO-MARKET & ROADMAP
     {
       componentKey: 'SlideA2GtmRoadmap',
