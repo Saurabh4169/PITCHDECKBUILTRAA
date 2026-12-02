@@ -72,66 +72,56 @@ export default function Slide05KeyBenefits({
 
         {/* Main Split: 6 Interactive Benefit Cards (Left) + Premium Flowchart Panel (Right) */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
-          {/* Left: 6 Benefit Selector Cards (2x3) */}
-          <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
+          {/* Left: 6 Clean Minimal Benefit Selector Rows (No Cards, No Duplicate Text) */}
+          <div className="lg:col-span-5 flex flex-col justify-center divide-y divide-gray-200/75">
             {data.cards.map((card, idx) => {
               const Icon = benefitIcons[idx % benefitIcons.length];
               const isSelected = activeIdx === idx;
               return (
-                <motion.button
+                <button
                   key={card.num}
                   onClick={() => setActiveIdx(idx)}
                   onMouseEnter={() => setActiveIdx(idx)}
-                  whileHover={{ y: -2 }}
-                  className={`group relative text-left p-3.5 rounded-2xl border transition-all duration-200 cursor-pointer flex flex-col justify-between overflow-hidden ${
+                  className={`group w-full text-left py-3 px-3 rounded-xl transition-all duration-150 cursor-pointer flex items-center justify-between gap-3 ${
                     isSelected
-                      ? 'bg-brand text-white border-brand shadow-lg shadow-brand/20'
-                      : 'bg-white text-ink border-gray-200/90 hover:border-brand/40 shadow-xs'
+                      ? 'bg-brand/[0.06] text-brand'
+                      : 'text-ink hover:bg-gray-50'
                   }`}
                 >
-                  <div>
-                    <div className="flex items-center justify-between mb-2">
-                      <span
-                        className={`font-mono text-[10px] font-bold px-2 py-0.5 rounded-full ${
-                          isSelected
-                            ? 'bg-white/20 text-white'
-                            : 'bg-brand/10 text-brand'
-                        }`}
-                      >
-                        Benefit {card.num}
-                      </span>
-                      <div
-                        className={`w-7 h-7 rounded-lg flex items-center justify-center ${
-                          isSelected
-                            ? 'bg-white/20 text-white'
-                            : 'bg-gray-100 text-brand'
-                        }`}
-                      >
-                        <Icon size={15} strokeWidth={2.2} />
-                      </div>
-                    </div>
-
-                    <h3 className="font-heading font-bold text-xs sm:text-sm leading-snug">
-                      {card.title}
-                    </h3>
-
-                    <p
-                      className={`font-sans text-[11px] mt-1 leading-snug line-clamp-2 ${
-                        isSelected ? 'text-white/85' : 'text-charcoal/75'
+                  <div className="flex items-center gap-3 min-w-0">
+                    <span
+                      className={`font-mono text-xs font-extrabold flex-shrink-0 ${
+                        isSelected ? 'text-brand' : 'text-gray-400 group-hover:text-brand'
                       }`}
                     >
-                      {card.desc}
-                    </p>
+                      {card.num}
+                    </span>
+                    <span className="font-heading font-bold text-sm truncate">
+                      {card.title}
+                    </span>
                   </div>
-                </motion.button>
+
+                  <div className="flex items-center gap-2 flex-shrink-0">
+                    <Icon
+                      size={16}
+                      className={isSelected ? 'text-brand' : 'text-gray-400 group-hover:text-brand'}
+                    />
+                    <ArrowRight
+                      size={14}
+                      className={`transition-transform ${
+                        isSelected
+                          ? 'text-brand translate-x-0.5 opacity-100'
+                          : 'text-gray-300 opacity-0 group-hover:opacity-100'
+                      }`}
+                    />
+                  </div>
+                </button>
               );
             })}
           </div>
 
-          {/* Right: Premium Animated Flowchart Diagram */}
-          <div className="lg:col-span-6 bg-white rounded-3xl border border-gray-200/90 shadow-xl p-5 sm:p-6 flex flex-col justify-between relative overflow-hidden">
-            <div className="absolute inset-0 bg-blueprint-grid opacity-50 pointer-events-none" />
-
+          {/* Right: Clean Card-Free Vertical Flow Diagram */}
+          <div className="lg:col-span-7 lg:pl-10 lg:border-l lg:border-gray-200/80 flex flex-col justify-center">
             <AnimatePresence mode="wait">
               <motion.div
                 key={`${currentTrack}-${activeIdx}`}
@@ -139,91 +129,68 @@ export default function Slide05KeyBenefits({
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -8 }}
                 transition={{ duration: 0.22 }}
-                className="relative z-10 flex-1 flex flex-col justify-between space-y-4"
+                className="flex flex-col justify-center space-y-6"
               >
-                {/* Flowchart Header */}
-                <div className="flex items-start justify-between gap-3 pb-3 border-b border-gray-150">
+                {/* Flow Header */}
+                <div className="flex items-start justify-between gap-4 pb-4 border-b border-gray-200/80">
                   <div>
-                    <span className="inline-flex items-center gap-1 font-mono text-[10px] font-bold uppercase tracking-wider text-brand bg-brand/10 px-2.5 py-0.5 rounded-full mb-1">
-                      <Sparkles size={10} />
+                    <span className="inline-flex items-center gap-1.5 font-mono text-[10px] font-bold uppercase tracking-wider text-brand mb-1">
+                      <Sparkles size={11} />
                       Outcome Flow {activeCard.num}
                     </span>
-                    <h3 className="font-heading font-extrabold text-lg text-ink leading-tight">
+                    <h3 className="font-heading font-extrabold text-xl text-ink leading-tight">
                       {activeCard.title}
                     </h3>
-                    <p className="font-sans text-xs text-charcoal/80 mt-0.5">
+                    <p className="font-sans text-xs sm:text-sm text-charcoal/75 mt-1 leading-relaxed">
                       {activeCard.desc}
                     </p>
                   </div>
-                  <div className="w-10 h-10 rounded-2xl bg-brand text-white flex items-center justify-center flex-shrink-0 shadow-md shadow-brand/20">
-                    <ActiveIcon size={19} />
+                  <div className="w-10 h-10 rounded-xl bg-brand/10 text-brand flex items-center justify-center flex-shrink-0">
+                    <ActiveIcon size={20} />
                   </div>
                 </div>
 
-                {/* 3-Node Vertical Connected Flowchart */}
-                <div className="space-y-2.5 my-auto relative">
+                {/* Open Card-Free 3-Step Vertical Timeline */}
+                <div className="relative pl-1 space-y-6">
+                  {/* Continuous vertical connector line */}
+                  <div className="absolute left-[19px] top-4 bottom-4 w-px bg-gray-200" />
+
                   {(activeCard.flow || []).map((node, nIdx) => {
                     const isLast = nIdx === activeCard.flow.length - 1;
                     return (
-                      <div key={nIdx} className="relative">
-                        <motion.div
-                          initial={{ opacity: 0, x: -10 }}
-                          animate={{ opacity: 1, x: 0 }}
-                          transition={{ delay: nIdx * 0.08 }}
-                          className={`flex items-center justify-between gap-3 p-3.5 rounded-2xl border ${
+                      <motion.div
+                        key={nIdx}
+                        initial={{ opacity: 0, x: -8 }}
+                        animate={{ opacity: 1, x: 0 }}
+                        transition={{ delay: nIdx * 0.08 }}
+                        className="relative flex items-start gap-4"
+                      >
+                        <div
+                          className={`relative z-10 w-9 h-9 rounded-full flex items-center justify-center font-mono text-xs font-bold flex-shrink-0 shadow-xs ${
                             isLast
-                              ? 'bg-emerald-50/70 border-emerald-200'
+                              ? 'bg-emerald-600 text-white'
                               : nIdx === 1
-                              ? 'bg-brand/[0.04] border-brand/25'
-                              : 'bg-gray-50/90 border-gray-200/80'
+                              ? 'bg-brand text-white'
+                              : 'bg-ink text-white'
                           }`}
                         >
-                          <div className="flex items-center gap-3">
-                            <div
-                              className={`w-7 h-7 rounded-full flex items-center justify-center font-mono text-xs font-bold flex-shrink-0 ${
-                                isLast
-                                  ? 'bg-emerald-600 text-white'
-                                  : nIdx === 1
-                                  ? 'bg-brand text-white'
-                                  : 'bg-ink text-white'
-                              }`}
-                            >
-                              {isLast ? <CheckCircle2 size={14} /> : `0${nIdx + 1}`}
-                            </div>
-                            <div>
-                              <span className="font-mono text-[9px] font-bold uppercase tracking-wider text-gray-500 block">
-                                {node.step}
-                              </span>
-                              <span className="font-heading font-bold text-xs sm:text-sm text-ink block">
-                                {node.label}
-                              </span>
-                            </div>
-                          </div>
+                          {isLast ? <CheckCircle2 size={16} /> : `0${nIdx + 1}`}
+                        </div>
 
-                          <span className="font-sans text-[11px] font-medium text-charcoal/80 text-right">
+                        <div className="pt-0.5">
+                          <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-gray-400 block">
+                            {node.step}
+                          </span>
+                          <span className="font-heading font-bold text-sm sm:text-base text-ink block mt-0.5">
+                            {node.label}
+                          </span>
+                          <span className="font-sans text-xs text-charcoal/75 block mt-0.5">
                             {node.detail}
                           </span>
-                        </motion.div>
-
-                        {/* Connector Arrow */}
-                        {!isLast && (
-                          <div className="flex justify-center py-0.5">
-                            <ArrowRight
-                              size={14}
-                              className="text-brand rotate-90"
-                              strokeWidth={2.5}
-                            />
-                          </div>
-                        )}
-                      </div>
+                        </div>
+                      </motion.div>
                     );
                   })}
-                </div>
-
-                {/* Flowchart Footer */}
-                <div className="pt-2.5 border-t border-gray-150 flex items-center justify-between text-[10px] font-mono text-gray-500">
-                  <span>Click or hover any benefit card to inspect workflow</span>
-                  <span className="text-brand font-bold">Verified Builtraa Flow</span>
                 </div>
               </motion.div>
             </AnimatePresence>
