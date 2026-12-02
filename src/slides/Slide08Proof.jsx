@@ -188,13 +188,13 @@ export default function Slide08Proof({
 
               <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-2.5 flex items-center gap-2 text-xs text-emerald-800">
                 <ShieldCheck size={16} className="text-emerald-600 flex-shrink-0" />
-                <span>Interactive System Flowcharts (DEMO DATA Labeled)</span>
+                <span>End-to-End Jobsite & Office Workflows</span>
               </div>
             </div>
 
             {/* Right Column: Interactive Flowchart Diagram */}
             <div className="lg:col-span-8 flex justify-center">
-              <ProofFlowDiagram activeIndex={activeScreenIndex} />
+              <ProofFlowDiagram activeIndex={activeScreenIndex} salesClean={true} />
             </div>
           </div>
         )}

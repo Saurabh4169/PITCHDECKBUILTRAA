@@ -1,38 +1,50 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import Slide from '../components/Slide';
-import { HelpCircle, CheckCircle2, Rocket, AlertCircle } from 'lucide-react';
+import { HelpCircle, Rocket, ShieldCheck } from 'lucide-react';
 
 export default function SlideB4OnboardingFaq({
   data,
-  slideNumber = 14,
-  totalSlides = 15,
+  slideNumber = 13,
+  totalSlides = 14,
   currentTrack = 'sales',
   onSelectTrack,
   onOpenDrawer,
 }) {
   const onboarding = [
-    { step: 'Step 01 [CONFIRM]', title: 'Import Projects & Employees', desc: 'Load your active project list, cost codes, and staff directory.' },
-    { step: 'Step 02 [CONFIRM]', title: 'Configure Roles & Approvals', desc: 'Set Super Admin permissions for HR, procurement, and site engineers.' },
-    { step: 'Step 03 [CONFIRM]', title: 'Train & Launch First Site', desc: 'Short, practical sessions for site, store, and HR teams.' },
+    {
+      step: 'Step 01',
+      title: 'Workspace & Cost Code Setup',
+      desc: 'Import your active projects, 11-division cost codes, material master, and employee records.',
+    },
+    {
+      step: 'Step 02',
+      title: 'Role Permissions & Routing',
+      desc: 'Configure the 17 built-in roles, GPS geofence boundaries, and multi-tier leave/PM approvals.',
+    },
+    {
+      step: 'Step 03',
+      title: 'Team Rollout & Go-Live',
+      desc: 'Focused training for site engineers, storekeepers, HR, and finance—without slowing active sites.',
+    },
   ];
 
   const faqs = [
     {
       q: 'Will our site engineers actually use it?',
-      a: 'Yes—daily logs, RFIs, and Ctrl+K search are built for fast field use without ERP clutter.',
+      a: 'Yes—daily logs, RFIs, punch lists, and Ctrl+K search are built for fast field use without ERP clutter.',
     },
     {
-      q: 'Can we start with one project first?',
-      a: '[CONFIRM] Pilot onboarding options let you test Builtraa on one active site before scaling.',
+      q: 'Can we adopt modules gradually?',
+      a: 'Yes. Start with Project Controls or HR/Procurement first, then activate additional modules as your team grows.',
     },
     {
       q: 'Is payroll and financial data kept private?',
-      a: 'Yes. Role-based permissions and Audit Logs lock HR, payroll, and budgets by role.',
+      a: 'Yes. Super Admin RBAC and complete Audit Logs restrict payroll, loans, and contract budgets by role.',
     },
     {
-      q: 'How is Builtraa priced for our team?',
-      a: '[CONFIRM] Tiered and modular plan options are tailored during your live demo.',
+      q: 'Can we bring in existing schedules and drawings?',
+      a: 'Yes. Import WBS project schedules directly and upload DWG/DXF drawings into the built-in CAD Viewer.',
     },
   ];
 
@@ -100,9 +112,9 @@ export default function SlideB4OnboardingFaq({
         </div>
 
         <div className="text-[11px] font-mono text-gray-400 border-t border-gray-150 pt-2 flex items-center justify-between">
-          <span className="flex items-center gap-1.5">
-            <AlertCircle size={12} className="text-amber-600" />
-            <span>[CONFIRM] Exact onboarding timeline and pilot scope with our team.</span>
+          <span className="flex items-center gap-1.5 text-emerald-700 font-semibold">
+            <ShieldCheck size={13} className="text-emerald-600" />
+            <span>Guided Setup for Site, Store, HR & Management Teams</span>
           </span>
           <span className="text-brand font-semibold">Next: Book a Live Demo</span>
         </div>

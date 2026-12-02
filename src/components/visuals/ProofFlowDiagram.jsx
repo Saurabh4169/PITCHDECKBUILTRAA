@@ -20,10 +20,10 @@ import {
   Building2,
   Hammer,
   Globe2,
+  Layers,
 } from 'lucide-react';
 
-const FLOWS = [
-  // 0: Project Dashboard (DEMO DATA)
+const INVESTOR_FLOWS = [
   {
     badge: 'DEMO DATA • Bahrain Project',
     title: 'Project Control & Field-to-Finance Flow',
@@ -65,8 +65,6 @@ const FLOWS = [
     ],
     footerNote: 'Super Admin RBAC • Global Search (Ctrl+K) • Customizable KPIs',
   },
-
-  // 1: Material & Procurement Queue
   {
     badge: 'Supply Chain Workflow',
     title: 'Site Request to GRN & Inventory Flow',
@@ -81,8 +79,6 @@ const FLOWS = [
     ],
     footerNote: 'Includes Operational Assets Request, Asset List & Vendor Directory',
   },
-
-  // 2: HR & Payroll Suite (DEMO DATA)
   {
     badge: 'DEMO DATA • Bahrain Company',
     title: 'Attendance-to-Payroll & Compliance Flow',
@@ -124,8 +120,6 @@ const FLOWS = [
     ],
     footerNote: 'Covers Ticket Management, Meeting Arrangements & HR Reports',
   },
-
-  // 3: Builtraa Network Marketplace
   {
     badge: 'Public Marketplace',
     title: 'Contractor Discovery & Matching Flow',
@@ -169,17 +163,164 @@ const FLOWS = [
   },
 ];
 
-export default function ProofFlowDiagram({ activeIndex = 0 }) {
-  const flow = FLOWS[activeIndex] || FLOWS[0];
+const SALES_FLOWS = [
+  // 0: Project Command & Cost Control (No Demo Data, Pure Practical Use)
+  {
+    badge: 'Project Delivery Use',
+    title: 'From Daily Site Activity to Cost & Schedule Control',
+    subtitle: 'Give project managers and site engineers one connected workspace for every active jobsite',
+    stages: [
+      {
+        step: 'Field Input',
+        label: '13-Part Daily Site Logs',
+        icon: MapPin,
+        color: 'bg-sky-50 border-sky-200 text-sky-700',
+        nodes: [
+          { icon: MapPin, text: 'GPS Site Boundary & Weather' },
+          { icon: ClipboardList, text: 'Manpower, Machinery & Work' },
+          { icon: ShieldCheck, text: 'Safety, Quality & Delay Logs' },
+        ],
+      },
+      {
+        step: 'Coordination',
+        label: 'Approvals & Scheduling',
+        icon: FileText,
+        color: 'bg-brand/5 border-brand/25 text-brand',
+        nodes: [
+          { icon: FileText, text: 'RFIs (Avg. Age & Overdue)' },
+          { icon: CheckSquare, text: 'Submittals, MAC & IR Tracking' },
+          { icon: Layers, text: 'WBS Gantt Schedule & Punch List' },
+        ],
+      },
+      {
+        step: 'Financial Control',
+        label: 'Division Budgets & Lock',
+        icon: Wallet,
+        color: 'bg-emerald-50 border-emerald-200 text-emerald-700',
+        nodes: [
+          { icon: Wallet, text: 'Committed vs. Direct Costs' },
+          { icon: FileCheck, text: 'Pending Exposure & Snapshots' },
+          { icon: ShieldCheck, text: 'Budget Lock & Audit Trail' },
+        ],
+      },
+    ],
+    footerNote: '17-Role RBAC • Global Search (Ctrl+K) • EOT Extensions & Permits',
+  },
+
+  // 1: Material & Procurement Supply Chain
+  {
+    badge: 'Procurement Use',
+    title: 'Zero-Leakage Material Request to GRN & Billing',
+    subtitle: 'Prevent duplicate orders, unapproved buying, and missing site deliveries',
+    pipeline: [
+      { num: '01', title: 'Site Material Request', detail: 'Site engineer submits coded request', icon: ClipboardList },
+      { num: '02', title: 'PM Approval Queue', detail: 'Project Manager reviews & approves', icon: Package },
+      { num: '03', title: 'Vendor RFQ / Quotes', detail: 'Purchasing compares supplier bids', icon: Search },
+      { num: '04', title: 'Purchase Order (PO)', detail: 'Official PO issued to chosen vendor', icon: ShoppingCart },
+      { num: '05', title: 'Delivery & GRN Receipt', detail: 'Storekeeper verifies site delivery', icon: Truck },
+      { num: '06', title: 'Inventory & Accounts', detail: 'Warehouse stock & supplier bills synced', icon: Warehouse },
+    ],
+    footerNote: 'Also tracks Operational Assets Requests, Tool Inventory & Vendor Directory',
+  },
+
+  // 2: HR, Workforce & Compliance Use (No Demo Data)
+  {
+    badge: 'HR & Workforce Use',
+    title: 'GPS Attendance, Visa Compliance & Payroll Closing',
+    subtitle: 'Eliminate paper timesheets, missed visa renewals, and manual payroll math',
+    stages: [
+      {
+        step: 'Site Check-In',
+        label: 'GPS & Automated Cutoffs',
+        icon: Users,
+        color: 'bg-sky-50 border-sky-200 text-sky-700',
+        nodes: [
+          { icon: MapPin, text: 'GPS Geofence Site Attendance' },
+          { icon: Clock, text: '9 AM Leave & 10:30 AM Cutoff' },
+          { icon: Users, text: 'Staff, Fixed & Hourly Workers' },
+        ],
+      },
+      {
+        step: 'Approvals & Visas',
+        label: 'Leave & Compliance Alerts',
+        icon: FileCheck,
+        color: 'bg-brand/5 border-brand/25 text-brand',
+        nodes: [
+          { icon: CheckSquare, text: '3-Tier Leave (PD → D → MD)' },
+          { icon: ShieldCheck, text: 'Passport IN/OUT Custody' },
+          { icon: FileText, text: '< 30-Day Visa Expiry Alerts' },
+        ],
+      },
+      {
+        step: 'Payroll & Exit',
+        label: 'Accurate Pay & Clearances',
+        icon: Wallet,
+        color: 'bg-emerald-50 border-emerald-200 text-emerald-700',
+        nodes: [
+          { icon: Wallet, text: 'Payroll, Loans & Increments' },
+          { icon: ClipboardList, text: 'Accounts/IT/Store Clearances' },
+          { icon: ShieldCheck, text: 'Employee Self-View & Reports' },
+        ],
+      },
+    ],
+    footerNote: 'Includes Disciplinary Logs, Travel Tickets, Digital Forms & Audit Logs',
+  },
+
+  // 3: CAD Viewer, Admin & Builtraa Network
+  {
+    badge: 'Admin & Contractor Hiring',
+    title: 'In-Browser CAD Tools & Public Contractor Network',
+    subtitle: 'Review DWG drawings internally and source vetted specialists across 51 US regions',
+    stages: [
+      {
+        step: 'Design & Tenders',
+        label: 'In-Browser CAD Viewer',
+        icon: Layers,
+        color: 'bg-brand/5 border-brand/25 text-brand',
+        nodes: [
+          { icon: Layers, text: 'DWG/DXF Layers & Light Theme' },
+          { icon: FileCheck, text: 'Compare Drawing Revisions' },
+          { icon: FileText, text: 'AI BOQ & Tender Preparation' },
+        ],
+      },
+      {
+        step: 'Company Assets',
+        label: 'Admin & Cost Control',
+        icon: Building2,
+        color: 'bg-sky-50 border-sky-200 text-sky-700',
+        nodes: [
+          { icon: Wallet, text: '11-Division Master Cost Codes' },
+          { icon: Truck, text: 'Fleet Vehicles & IT Assets' },
+          { icon: ShieldCheck, text: '17-Role Access Permissions' },
+        ],
+      },
+      {
+        step: 'Hiring Network',
+        label: 'Builtraa Network',
+        icon: Globe2,
+        color: 'bg-emerald-50 border-emerald-200 text-emerald-700',
+        nodes: [
+          { icon: Hammer, text: '4 Trades & 4 Company Types' },
+          { icon: Building2, text: '4 Industry Market Sectors' },
+          { icon: MapPin, text: '51 US Regions Interactive Map' },
+        ],
+      },
+    ],
+    footerNote: 'Connects internal project execution with public contractor discovery',
+  },
+];
+
+export default function ProofFlowDiagram({ activeIndex = 0, salesClean = false }) {
+  const flows = salesClean ? SALES_FLOWS : INVESTOR_FLOWS;
+  const flow = flows[activeIndex] || flows[0];
 
   return (
     <div className="w-full h-full min-h-[340px] bg-white rounded-2xl border border-gray-200/90 shadow-xl p-5 flex flex-col justify-between relative overflow-hidden">
-      {/* Subtle Background Grid */}
       <div className="absolute inset-0 bg-blueprint-grid opacity-50 pointer-events-none" />
 
       <AnimatePresence mode="wait">
         <motion.div
-          key={activeIndex}
+          key={`${salesClean ? 's' : 'i'}-${activeIndex}`}
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -10 }}
@@ -201,7 +342,7 @@ export default function ProofFlowDiagram({ activeIndex = 0 }) {
             </div>
           </div>
 
-          {/* Diagram Body: Either 3-Stage Connected Flowchart OR 6-Step Procurement Pipeline */}
+          {/* Diagram Body */}
           {flow.pipeline ? (
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 my-auto">
               {flow.pipeline.map((item, idx) => {
@@ -242,7 +383,6 @@ export default function ProofFlowDiagram({ activeIndex = 0 }) {
                     transition={{ delay: sIdx * 0.08 }}
                     className="relative bg-gray-50/80 rounded-2xl border border-gray-200/90 p-3.5 flex flex-col justify-between"
                   >
-                    {/* Connector Arrow between columns on desktop */}
                     {sIdx < flow.stages.length - 1 && (
                       <div className="hidden md:flex absolute -right-3 top-1/2 -translate-y-1/2 z-20 w-5 h-5 rounded-full bg-white border border-brand/40 text-brand items-center justify-center shadow-sm">
                         <ArrowRight size={11} strokeWidth={2.5} />
@@ -287,7 +427,7 @@ export default function ProofFlowDiagram({ activeIndex = 0 }) {
           {/* Diagram Footer */}
           <div className="pt-2.5 border-t border-gray-150 flex items-center justify-between text-[10px] font-mono text-gray-500">
             <span>{flow.footerNote}</span>
-            <span className="text-brand font-bold">Live System Architecture</span>
+            <span className="text-brand font-bold">Operational Workflow</span>
           </div>
         </motion.div>
       </AnimatePresence>

@@ -2,17 +2,17 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import Slide from '../components/Slide';
 import { DECK_CONTENT } from '../data/slides';
-import { Sparkles, Repeat, Layers, CreditCard, AlertCircle } from 'lucide-react';
+import { Sparkles, Repeat, Layers, CreditCard, AlertCircle, CheckCircle2 } from 'lucide-react';
 
 export default function Slide07BusinessModel({
   data: propData,
   slideNumber = 7,
-  totalSlides = 11,
+  totalSlides = 15,
   currentTrack = 'sales',
   onSelectTrack,
   onOpenDrawer,
 }) {
-  const data = propData || DECK_CONTENT[currentTrack]?.[6] || DECK_CONTENT.sales[6];
+  const data = propData || DECK_CONTENT[currentTrack]?.[7] || DECK_CONTENT.sales[7];
   const streamIcons = [Sparkles, Repeat, Layers, CreditCard];
 
   return (
@@ -26,7 +26,7 @@ export default function Slide07BusinessModel({
       onOpenDrawer={onOpenDrawer}
     >
       <div className="w-full grid grid-cols-1 lg:grid-cols-12 gap-8 items-center my-auto">
-        {/* Left: Numbered List of Revenue Streams / Plans */}
+        {/* Left: Numbered List */}
         <motion.div
           className="lg:col-span-7 flex flex-col justify-center space-y-4"
           initial={{ opacity: 0, x: -25 }}
@@ -50,7 +50,7 @@ export default function Slide07BusinessModel({
             </p>
           </div>
 
-          {/* Interactive Stream Cards */}
+          {/* Interactive Stream / Module Cards */}
           <div className="space-y-2.5 pt-1">
             {data.streams.map((stream, idx) => {
               const Icon = streamIcons[idx] || Sparkles;
@@ -68,9 +68,16 @@ export default function Slide07BusinessModel({
                       <h3 className="font-heading font-bold text-xs sm:text-sm text-ink">
                         {stream.num}. {stream.title}
                       </h3>
-                      <span className="text-[10px] font-mono text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full border border-amber-200">
-                        {stream.validation}
-                      </span>
+                      {stream.validation ? (
+                        <span className="text-[10px] font-mono text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full border border-amber-200">
+                          {stream.validation}
+                        </span>
+                      ) : stream.badge ? (
+                        <span className="inline-flex items-center gap-1 text-[10px] font-mono text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">
+                          <CheckCircle2 size={10} />
+                          {stream.badge}
+                        </span>
+                      ) : null}
                     </div>
                     <p className="font-sans text-xs text-charcoal/80 leading-relaxed">
                       {stream.desc}
@@ -82,7 +89,7 @@ export default function Slide07BusinessModel({
           </div>
         </motion.div>
 
-        {/* Right: Side Growth / Onboarding Card with AI Image */}
+        {/* Right: Side Card with Image */}
         <motion.div
           className="lg:col-span-5 flex flex-col justify-center space-y-4"
           initial={{ opacity: 0, x: 25 }}
@@ -124,12 +131,14 @@ export default function Slide07BusinessModel({
             </div>
           )}
 
-          <div className="bg-amber-50/70 border border-amber-200/80 rounded-xl p-3 flex items-start gap-2 text-[11px] text-amber-900">
-            <AlertCircle size={14} className="text-amber-600 flex-shrink-0 mt-0.5" />
-            <span>
-              Pricing and tier assumptions are marked for client confirmation—no unverified revenue figures are claimed.
-            </span>
-          </div>
+          {!data.hideConfirmNote && (
+            <div className="bg-amber-50/70 border border-amber-200/80 rounded-xl p-3 flex items-start gap-2 text-[11px] text-amber-900">
+              <AlertCircle size={14} className="text-amber-600 flex-shrink-0 mt-0.5" />
+              <span>
+                Pricing and tier assumptions are marked for client confirmation—no unverified revenue figures are claimed.
+              </span>
+            </div>
+          )}
         </motion.div>
       </div>
     </Slide>

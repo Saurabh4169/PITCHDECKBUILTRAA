@@ -217,33 +217,69 @@ export const DECK_CONTENT = {
       id: 'key-benefits',
       sectionTag: '05 / Key Benefits',
       tag: 'INVESTOR • Value & Retention',
-      headline: 'Teams gain faster approvals, tighter stock control, and cleaner payroll.',
+      headline: 'Six operational outcomes driving adoption, retention, and expansion.',
       subheadline:
-        'Combining top-of-funnel contractor discovery with deep daily ERP workflows drives multi-module retention.',
+        'Every workflow connects field actions to financial and HR control—creating multi-module stickiness across projects.',
       cards: [
         {
           num: '01',
-          title: 'Traceable Approvals',
-          desc: 'RFIs, submittals, EOT extensions, and permits stay logged with clear audit trails.',
-          slot: 'architects-blueprints',
+          title: 'Traceable Project Approvals',
+          desc: 'RFIs (Avg. Age & Overdue), Submittals, and EOT extensions stay logged with audit trails.',
+          flow: [
+            { step: 'Trigger', label: 'Site RFI / Submittal', detail: 'Logged with priority & due date' },
+            { step: 'Process', label: 'Routed Ownership', detail: 'Avg. age & overdue tracking' },
+            { step: 'Outcome', label: 'Zero Lost Approvals', detail: 'Full audit trail for disputes' },
+          ],
         },
         {
           num: '02',
           title: 'Controlled Material Spend',
-          desc: 'Linked Procurement Queues, POs, GRNs, and Accounts & Bills prevent duplicate orders.',
-          slot: 'heavy-equipment',
+          desc: 'Linked Material Requests, PM queues, RFQs, POs, and GRNs stop duplicate orders.',
+          flow: [
+            { step: 'Trigger', label: 'Site Material Request', detail: 'Site-coded item requisition' },
+            { step: 'Process', label: 'PM Queue → RFQ → PO', detail: 'Vendor quote comparison' },
+            { step: 'Outcome', label: 'Verified GRN & Stock', detail: 'Synced to Accounts & Bills' },
+          ],
         },
         {
           num: '03',
           title: 'Unified HR & Compliance',
-          desc: 'Attendance, leave, loans, disciplinary logs, and clearance forms feed monthly payroll.',
-          slot: 'construction-pm-tablet',
+          desc: 'Attendance, Passport IN/OUT, 30-day visa alerts, and clearances feed payroll.',
+          flow: [
+            { step: 'Trigger', label: 'Daily Site Attendance', detail: 'Automated 10:30 AM cutoff' },
+            { step: 'Process', label: 'Leave, Loans & Visas', detail: 'Multi-tier approvals & alerts' },
+            { step: 'Outcome', label: 'Clean Monthly Payroll', detail: 'Clearance & audit ready' },
+          ],
         },
         {
           num: '04',
+          title: 'Real-Time Budget Variance',
+          desc: 'Track Original vs. Revised Budgets, Committed & Direct Costs, and Budget Lock.',
+          flow: [
+            { step: 'Trigger', label: 'Division Cost Codes', detail: 'Labor, Material, Equipment' },
+            { step: 'Process', label: 'Exposure & Changes', detail: 'Snapshots & forecasting' },
+            { step: 'Outcome', label: 'Protected Margins', detail: 'Budget Lock & variance view' },
+          ],
+        },
+        {
+          num: '05',
+          title: '13-Part Site Accountability',
+          desc: 'Daily Logs track weather, manpower, equipment, safety, quality, and delays.',
+          flow: [
+            { step: 'Trigger', label: '13 Daily Log Modules', detail: 'GPS boundary & weather' },
+            { step: 'Process', label: 'Safety & Quality NCRs', detail: 'Punch list & overtime logs' },
+            { step: 'Outcome', label: 'Executive Visibility', detail: 'Live site-to-office sync' },
+          ],
+        },
+        {
+          num: '06',
           title: 'Two-Part Platform Moat',
-          desc: 'Builtraa Network feeds contractor discovery while Builtraa ERP powers daily project execution.',
-          slot: 'tower-cranes',
+          desc: 'Builtraa Network drives contractor discovery while ERP locks in daily execution.',
+          flow: [
+            { step: 'Trigger', label: '51-Region US Network', detail: 'Filter trades, types & sectors' },
+            { step: 'Process', label: 'Tenders & CAD Viewer', detail: 'Super Admin RBAC & Ctrl+K' },
+            { step: 'Outcome', label: 'Compounding Retention', detail: 'Discovery + ERP in one' },
+          ],
         },
       ],
     },
@@ -713,180 +749,227 @@ export const DECK_CONTENT = {
       headline: 'Automate HR payroll internally and source contractors publicly.',
     },
 
-    // 05. KEY BENEFITS
+    // 05. KEY BENEFITS (SALES - SHARPENED VERIFIED CAPABILITIES)
     {
       slideNumber: 5,
       id: 'key-benefits',
       sectionTag: '05 / Key Benefits',
       tag: 'CUSTOMER • Practical Outcomes',
-      headline: 'Teams gain faster approvals, tighter stock control, and cleaner payroll.',
+      headline: 'Six practical outcomes your site, store, HR, and finance teams gain.',
       subheadline:
-        'Built to give office and jobsite teams clear accountability without juggling separate spreadsheets.',
+        'Click any benefit below to see how Builtraa connects daily field actions into clean, automated results.',
       cards: [
         {
           num: '01',
-          title: 'Faster Project Approvals',
-          desc: 'Track RFIs, submittals, transmittals, and EOT extensions with clear audit trails.',
-          slot: 'architects-blueprints',
+          title: 'Faster RFI, Submittal & EOT Approvals',
+          desc: 'Track RFIs (Avg. Age & overdue days), Submittals, Transmittals, and EOT extensions.',
+          flow: [
+            { step: 'Input', label: 'Site RFI / Submittal', detail: 'Logged with priority & due date' },
+            { step: 'Workflow', label: 'Routed Ownership', detail: 'Avg. age & overdue alerts' },
+            { step: 'Result', label: 'Faster Sign-Offs', detail: 'Nothing buried in email' },
+          ],
         },
         {
           num: '02',
-          title: 'Tighter Material Control',
-          desc: 'Link Material Requests to RFQs, POs, GRN receipts, inventory, and Accounts & Bills.',
-          slot: 'heavy-equipment',
+          title: 'Zero-Leakage Material & GRN Control',
+          desc: 'Link Material Requests to PM approval, vendor RFQs, POs, GRNs, and Inventory.',
+          flow: [
+            { step: 'Input', label: 'Site Material Request', detail: 'Site-coded item requisition' },
+            { step: 'Workflow', label: 'PM Queue → RFQ → PO', detail: 'Compare supplier quotes' },
+            { step: 'Result', label: 'Verified GRN & Stock', detail: 'Synced to Accounts & Bills' },
+          ],
         },
         {
           num: '03',
-          title: 'Cleaner Monthly Payroll',
-          desc: 'Connect daily attendance, leave, loans, and salary increments directly to payroll.',
-          slot: 'construction-pm-tablet',
+          title: 'Automated HR, Visas & Monthly Payroll',
+          desc: 'GPS attendance cutoffs, 3-tier leave, <30-day visa alerts, clearances, and payroll.',
+          flow: [
+            { step: 'Input', label: 'Site-Wise Attendance', detail: '9 AM Leave & 10:30 AM cutoff' },
+            { step: 'Workflow', label: '3-Tier Leave & Visas', detail: 'PD → Director → MD + Passport IN/OUT' },
+            { step: 'Result', label: 'Error-Free Payroll', detail: 'Loans & clearances synced' },
+          ],
         },
         {
           num: '04',
-          title: 'Clear Financial Context',
-          desc: 'View contract value, variations, total value, and cost codes on one project dashboard.',
-          slot: 'commercial-building',
+          title: 'Real-Time Budget & Cost Variance',
+          desc: '11-division Cost Codes tracking Committed & Direct Costs, Exposure, and Budget Lock.',
+          flow: [
+            { step: 'Input', label: '11-Division Cost Codes', detail: 'Labor, Material, Equipment, Subcontract' },
+            { step: 'Workflow', label: 'Variance & Forecasting', detail: 'Snapshots & change history' },
+            { step: 'Result', label: 'Budget Lock Control', detail: 'Spot cost overruns early' },
+          ],
+        },
+        {
+          num: '05',
+          title: 'GPS Workforce & 13-Part Daily Logs',
+          desc: 'Live geofenced check-ins plus weather, machinery, safety, quality, and overtime logs.',
+          flow: [
+            { step: 'Input', label: 'GPS Geofence Check-In', detail: 'Verified site radius + weather' },
+            { step: 'Workflow', label: '13 Daily Log Modules', detail: 'Safety, quality, delays & overtime' },
+            { step: 'Result', label: 'Full Site Accountability', detail: 'Consultant-ready daily reports' },
+          ],
+        },
+        {
+          num: '06',
+          title: 'CAD Viewer, 17-Role RBAC & Hiring',
+          desc: 'In-browser DWG/DXF revision compare, AI BOQ, Ctrl+K search, and 51-region US Network.',
+          flow: [
+            { step: 'Input', label: 'DWG/DXF CAD Viewer', detail: 'Layers & revision compare' },
+            { step: 'Workflow', label: '17 Roles & Ctrl+K', detail: 'Super Admin access control' },
+            { step: 'Result', label: 'One Unified System', detail: 'Plus vetted contractor hiring' },
+          ],
         },
       ],
     },
 
-    // 06. WHO IT SERVES
+    // 06. WHO IT SERVES (SALES - ALL VERIFIED ROLES)
     {
       slideNumber: 6,
       id: 'who-it-serves',
       sectionTag: '06 / Who It Serves',
-      tag: 'CORE • Built for Every Role',
-      headline: 'Role-based workspaces serve every stakeholder from jobsite to head office.',
+      tag: 'CORE • All 17 Roles + Partners',
+      headline: 'Dedicated tools for every role—from site foremen to managing directors.',
       subheadline:
-        'Super Admins configure permissions so each team member—including Employee View—sees only what they need.',
+        'Builtraa’s 17 built-in roles ensure each team member gets the exact workflows they need without clutter.',
       tiles: [
         {
-          role: 'Contractors',
-          desc: 'Run Daily Logs, Tasks, Cost Codes, Contracts, Vehicles, and IT Assets in one place.',
-          slot: 'commercial-building',
+          role: 'Project Directors & Managers',
+          rolesTag: 'Executive & PM',
+          desc: 'Track Workflow KPIs, WBS Gantt schedules, EOT extensions, permits, budgets, and final sign-offs.',
         },
         {
-          role: 'Project Managers',
-          desc: 'Track Workflow KPIs, Progress, EOT Extensions, Permits, Observations, and Punch Lists.',
-          slot: 'construction-pm-tablet',
+          role: 'Site Engineers & Supervisors',
+          rolesTag: 'Field Ops',
+          desc: 'Submit 13-part Daily Logs, tasks, RFIs, Material Requests, and GPS-geofenced site updates.',
         },
         {
-          role: 'HR & Admin',
-          desc: 'Manage Employees, Attendance, Leave, Payroll, Loans, Clearance Forms, and Audit Logs.',
-          slot: 'engineers-meeting',
+          role: 'Safety & Quality Surveyors',
+          rolesTag: 'HSE & QS',
+          desc: 'Log safety & quality observations, inspections, punch lists, cost estimation, and variance.',
         },
         {
-          role: 'Procurement Teams',
-          desc: 'Control Procurement Queue, RFQs, Purchase Orders, Deliveries, GRNs, and Vendors.',
-          slot: 'heavy-equipment',
+          role: 'Document Controllers',
+          rolesTag: 'Docs & CAD',
+          desc: 'Manage project documents, submittals, transmittals, and DWG/DXF drawing revision comparisons.',
         },
         {
-          role: 'Consultants',
-          desc: 'Review RFIs, Submittals, CAD Tenders, Documents, and site Observations.',
-          slot: 'architects-blueprints',
+          role: 'Purchase Managers & Store Keepers',
+          rolesTag: 'Supply Chain',
+          desc: 'Process Procurement Queues, vendor RFQs, POs, deliveries, GRN receipts, and site inventory.',
         },
         {
-          role: 'Clients & Owners',
-          desc: 'Monitor project progress, variations, and source contractors on Builtraa Network.',
-          slot: 'tower-cranes',
+          role: 'HR & Admin Teams',
+          rolesTag: 'People & Assets',
+          desc: 'Run attendance, 3-tier leave, <30-day visa alerts, clearances, fleet vehicles, and IT assets.',
+        },
+        {
+          role: 'Accounts & Accountants',
+          rolesTag: 'Finance',
+          desc: 'Reconcile monthly payroll, employee loans, leave salary, vendor bills, and 11-division cost codes.',
+        },
+        {
+          role: 'Owners, Architects & Consultants',
+          rolesTag: 'External',
+          desc: 'Monitor contract values, variations, and source vetted contractors across 51 US regions.',
         },
       ],
     },
 
-    // 07. BUSINESS MODEL
+    // 07. BUSINESS MODEL (SALES - NO PRICING / NO CONFIRM TAGS)
     {
       slideNumber: 7,
       id: 'business-model',
       sectionTag: '07 / Business Model',
-      tag: 'CORE • [CONFIRM] Plans',
-      headline: 'Builtraa combines recurring ERP subscriptions with marketplace listing revenue.',
+      tag: 'CUSTOMER • Flexible Adoption',
+      headline: 'Adopt what your sites need today and scale as your business grows.',
       subheadline:
-        'Flexible commercial options currently being finalized—[CONFIRM] final pricing with our team during your demo.',
-      viewTag: 'Customer Plans',
+        'Start with core project delivery or company-wide operations—tailored to your active sites and team structure.',
+      viewTag: 'Modular Platform',
+      hideConfirmNote: true,
       streams: [
         {
           num: '01',
-          title: 'Option A: Tiered SaaS Plans',
-          desc: 'Monthly or annual subscription scaled by active projects, users, or company tier.',
-          validation: '[CONFIRM] Plan Rates',
+          title: 'Core Project & Site Workspace',
+          desc: 'Daily Logs, WBS Gantt Schedule, Tasks, RFIs, Submittals, Punch Lists, and Budget Controls.',
+          badge: 'Project Suite',
         },
         {
           num: '02',
-          title: 'Option B: Modular ERP Suite',
-          desc: 'Start with Project Controls and add Material Management or HR & Payroll as needed.',
-          validation: '[CONFIRM] Module Pricing',
+          title: 'Material & Procurement Suite',
+          desc: 'Connect site Material Requests to PM approvals, vendor RFQs, Purchase Orders, GRNs, and Inventory.',
+          badge: 'Supply Chain',
         },
         {
           num: '03',
-          title: 'Option C: Builtraa Network Access',
-          desc: 'List your company profile or search trades across 51 US regions with optional upgrades.',
-          validation: '[CONFIRM] Listing Tiers',
+          title: 'HR, Workforce & Compliance Suite',
+          desc: 'GPS Workforce Tracker, automated attendance cutoffs, 3-tier leave, visa alerts, clearances, and payroll.',
+          badge: 'Workforce & HR',
         },
         {
           num: '04',
-          title: 'Guided Project Onboarding',
-          desc: 'Configure cost codes, user roles, and sample workflows for your first active site.',
-          validation: '[CONFIRM] Onboarding Scope',
+          title: 'Administration, CAD & Builtraa Network',
+          desc: '17-role RBAC, DWG/DXF CAD Viewer, Vehicles & IT Assets, plus public 51-region contractor discovery.',
+          badge: 'Enterprise & Network',
         },
       ],
       sideCard: {
-        title: 'Tailored to Your Team',
-        desc: 'We walk through your exact project count, HR needs, and procurement workflow before recommending a plan.',
+        title: 'Tailored to Your Projects',
+        desc: 'During your live walkthrough, we configure the exact modules, user roles, and rollout plan that fit your active jobsites.',
         metrics: [
-          { label: 'Live Demo', value: '30 Minutes' },
-          { label: 'Final Pricing', value: '[CONFIRM]' },
+          { label: 'Live Walkthrough', value: '30 Minutes' },
+          { label: 'Deployment', value: 'Cloud Ready' },
         ],
       },
     },
 
-    // 08. PRODUCT PROOF
+    // 08. PRODUCT PROOF (SALES - HIGH-IMPACT OPERATIONAL FLOWS, NO DEMO DATA)
     {
       slideNumber: 8,
       id: 'proof',
       sectionTag: '08 / Product Proof',
-      tag: 'CUSTOMER • Live Screenshots (With DEMO DATA)',
-      headline: 'Live software built for real projects, procurement, HR, and hiring.',
+      tag: 'CUSTOMER • Live Capabilities',
+      headline: 'See how every department stays connected from day one to handover.',
       subheadline:
-        'Actual captures from Builtraa ERP & Network. Metrics shown in captures reflect our Bahrain DEMO DATA environment.',
+        'Explore the four core operational workflows built inside Builtraa—designed to eliminate daily jobsite bottlenecks.',
       mode: 'sales',
       sales: {
         screens: [
           {
             slot: 'project-dashboard',
-            label: 'Project Dashboard (DEMO DATA)',
-            desc: 'Manama Central Cold Storage Facility (BHD 4.3M): GPS boundary, live weather, 5 RFIs, 11 submittals, 5 tasks.',
+            label: 'Project Command & Cost Control',
+            desc: 'GPS boundary, live weather, 13-part Daily Logs, RFIs, Submittals, Gantt Schedule & Budget Lock.',
           },
           {
             slot: 'procurement',
-            label: 'Material & Procurement Queue',
-            desc: 'Track Procurement Queue, vendor RFQs, Purchase Orders, Deliveries, Material Master, and GRN Receipts.',
+            label: 'Zero-Leakage Material Supply Chain',
+            desc: 'Site Material Requests → PM Approval → Vendor RFQs → POs → GRN Delivery Receipts & Inventory.',
           },
           {
             slot: 'hr-dashboard',
-            label: 'HR & Payroll Suite (DEMO DATA)',
-            desc: 'Bahrain demo company: 21 employees, 21 project sites, BHD 27,162 monthly payroll, Attendance, Leave & Loans.',
+            label: 'GPS Attendance, Visas & Payroll',
+            desc: 'Geofenced check-in, 9 AM/10:30 AM cutoffs, 3-tier leave, <30-day visa alerts & clearances.',
           },
           {
             slot: 'directory',
-            label: 'Builtraa Network Marketplace',
-            desc: '"Find Your Next Contractor" — filter 4 trades, 4 company types, 4 market sectors, and 51 US regions.',
+            label: 'CAD Viewer, Assets & Network',
+            desc: 'In-browser DWG/DXF revision compare, AI BOQ, Vehicles/IT Assets & 51-region contractor map.',
           },
         ],
       },
     },
 
-    // NEW SALES SLIDE B3: REAL USE CASE (DEMO DATA) & SECURITY / RBAC
+    // NEW SALES SLIDE B3: REAL USE CASES & SECURITY / RBAC (NO DEMO DATA, CALM WHITE UI)
     {
       componentKey: 'SlideB3UseCaseSecurity',
       id: 'sales-use-case-security',
-      sectionTag: 'Use Case & Security',
-      tag: 'CUSTOMER • DEMO DATA + RBAC',
-      headline: 'See how 21 sites run securely with role-based access control.',
+      sectionTag: 'Use Cases & Security',
+      tag: 'CUSTOMER • Real Applications + RBAC',
+      headline: 'Built for every project type—protected by role-based access control.',
       subheadline:
-        'Modeled on a Bahrain contractor (DEMO DATA) with enterprise permissions protecting sensitive payroll and budgets.',
+        'Practical construction use cases backed by 17-role Super Admin permissions, audit trails, and Ctrl+K search.',
     },
 
-    // 09. ALTERNATIVES AND COMPETITION
+    // 09. ALTERNATIVES AND COMPETITION (SALES - CLEAN, NO CONFIRM)
     {
       slideNumber: 9,
       id: 'alternatives',
@@ -894,9 +977,9 @@ export const DECK_CONTENT = {
       tag: 'CORE • Today vs. Builtraa',
       headline: 'Teams today juggle spreadsheets, WhatsApp, and disconnected point software.',
       subheadline:
-        'See how Builtraa replaces fragmented tools. Named external competitors marked [CONFIRM].',
+        'See how Builtraa replaces fragmented tools with one connected system for site, store, HR, and hiring.',
       viewTag: 'Before & After',
-      columns: ['B2B Directory', 'Project PM & RFIs', 'Material & GRN', 'HR & Payroll', 'GPS & Site Logs'],
+      columns: ['B2B Directory', 'Project PM & RFIs', 'Material & GRN', 'HR & Payroll', 'GPS & CAD Tools'],
       rows: [
         {
           name: 'Spreadsheets & WhatsApp',
@@ -904,67 +987,25 @@ export const DECK_CONTENT = {
           tradeoff: 'Free to start, but approvals get lost and teams waste hours reconciling files.',
         },
         {
-          name: 'Legacy ERPs [CONFIRM Names]',
+          name: 'Legacy Enterprise ERPs',
           scores: [false, true, true, true, false],
           tradeoff: 'Complex setup and rigid screens that site engineers often avoid using.',
         },
         {
-          name: 'Point PM Tools [CONFIRM Names]',
+          name: 'Separate Point Apps',
           scores: [false, true, false, false, true],
           tradeoff: 'Helpful for field tasks, but leave procurement, GRN, and HR in separate apps.',
         },
         {
           name: 'Builtraa (ERP + Network)',
           scores: [true, true, true, true, true],
-          tradeoff: 'One login for Daily Logs, RFIs, Procurement/GRN, HR/Payroll, and Contractor Hiring.',
+          tradeoff: 'One login for Daily Logs, RFIs, Procurement/GRN, HR/Payroll, CAD Viewer & Contractor Hiring.',
           isBuiltraa: true,
         },
       ],
     },
 
-    // 10. TEAM
-    {
-      slideNumber: 10,
-      id: 'team',
-      sectionTag: '10 / Team',
-      tag: 'CUSTOMER • [CONFIRM] Support & Domain',
-      headline: 'Built by domain operators combining construction knowledge with cloud engineering.',
-      subheadline:
-        'Backed by product, engineering, and construction workflow specialists [CONFIRM team bios].',
-      members: [
-        {
-          role: 'Leadership [CONFIRM]',
-          focus: 'Construction Tech Vision',
-          desc: 'Dedicated to building practical tools for contractors, PMs, HR, and procurement.',
-          slot: 'construction-pm-tablet',
-          badge: '[CONFIRM Bio]',
-        },
-        {
-          role: 'Product & Engineering [CONFIRM]',
-          focus: 'Cloud ERP & Marketplace',
-          desc: 'Delivers role-based access, Ctrl+K search, KPI customization, and live updates.',
-          slot: 'engineers-meeting',
-          badge: '[CONFIRM Bio]',
-        },
-        {
-          role: 'Construction Ops [CONFIRM]',
-          focus: 'GCC & US Workflows',
-          desc: 'Aligns RFIs, submittals, EOTs, GRNs, and HR clearances to real site standards.',
-          slot: 'architects-blueprints',
-          badge: '[CONFIRM Bio]',
-        },
-        {
-          role: 'Onboarding & Success [CONFIRM]',
-          focus: 'Guided Team Rollout',
-          desc: 'Helps configure cost codes, projects, and user roles for your team.',
-          slot: 'commercial-building',
-          badge: '[CONFIRM Bio]',
-        },
-      ],
-      teamNote: '[CONFIRM] Verified team names, bios, and regional support hours.',
-    },
-
-    // NEW SALES SLIDE B4: IMPLEMENTATION, ONBOARDING & FAQ
+    // NEW SALES SLIDE B4: IMPLEMENTATION, ONBOARDING & FAQ (NO CONFIRM)
     {
       componentKey: 'SlideB4OnboardingFaq',
       id: 'sales-onboarding-faq',
@@ -973,31 +1014,31 @@ export const DECK_CONTENT = {
       headline: 'Go live without disrupting active jobsites—answers to key questions.',
     },
 
-    // 11. NEXT STEP
+    // 11. NEXT STEP (SALES - CLEAN, NO CONFIRM)
     {
       slideNumber: 11,
       id: 'next-step',
       sectionTag: '11 / Next Step',
-      tag: 'CORE • Book Demo or Discuss Investment',
-      headline: 'Book a live project demo or discuss partnering on growth.',
+      tag: 'CORE • Book Your Demo',
+      headline: 'See Builtraa running on your real construction workflow.',
       subheadline:
-        'See Builtraa ERP and Builtraa Network in action with a personalized 30-minute walkthrough.',
+        'Book a personalized 30-minute walkthrough of Project Controls, Material Procurement, HR & Payroll, and Builtraa Network.',
       mode: 'sales',
       stepsToStart: [
         {
           num: '01',
           title: 'Book a 30-Min Live Demo',
-          desc: 'Walk through Project Controls, Procurement/GRN, HR/Payroll, and Builtraa Network.',
+          desc: 'Walk through the exact ERP modules and workflows your project teams need most.',
         },
         {
           num: '02',
-          title: 'Confirm Your Scope [CONFIRM]',
-          desc: 'Review your active sites, user roles, and preferred pricing structure.',
+          title: 'Map Your Roles & Cost Codes',
+          desc: 'Review your active sites, 17-role permissions, and approval routing.',
         },
         {
           num: '03',
-          title: 'Pilot Project Setup [CONFIRM]',
-          desc: 'Launch on a live project with cost codes, GPS boundary, and team permissions.',
+          title: 'Launch on Your Active Sites',
+          desc: 'Go live with GPS boundaries, Daily Logs, RFIs, Procurement, and HR.',
         },
       ],
       primaryCta: {
@@ -1010,7 +1051,7 @@ export const DECK_CONTENT = {
       secondaryCta: {
         badge: 'Evaluating as an Investor?',
         title: "Let's Talk Investment",
-        desc: 'Switch to the Investor Deck for market placeholders, business model options, and ask.',
+        desc: 'Switch to the Investor Deck for market opportunity, business model, and ask.',
         cta: 'View Investor Deck',
       },
     },

@@ -119,7 +119,7 @@ export default function SlideB1ProjectProcurement({
           </div>
 
           <div className="lg:col-span-8 flex justify-center">
-            <ProofFlowDiagram activeIndex={current.flowIndex} />
+            <ProofFlowDiagram activeIndex={current.flowIndex} salesClean={true} />
           </div>
         </div>
       </div>

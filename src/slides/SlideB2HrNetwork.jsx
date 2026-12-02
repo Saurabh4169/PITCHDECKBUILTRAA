@@ -19,24 +19,24 @@ export default function SlideB2HrNetwork({
       label: 'HR, Payroll & Admin',
       flowIndex: 2,
       icon: Users,
-      title: 'Attendance, Leave, Clearances & Company Assets',
+      title: 'How HR & Admin Teams Use Builtraa Every Day',
       items: [
-        'Employees, Attendance, Leave, Loans & Increments',
-        'Digital Forms, Clearance Form & Employee Rejoining',
-        'Disciplinary Action, Ticket Mgmt & Payroll Settings',
-        'Admin: Users, Cost Codes, CAD Viewer, Vehicles & IT Assets',
+        'Track GPS site attendance with automated morning absence cutoffs',
+        'Route leave requests sequentially (Project Director → Director → MD)',
+        'Monitor Passport IN/OUT custody & <30-day visa expiry alerts',
+        'Sync attendance, loans, clearances & increments straight to payroll',
       ],
     },
     network: {
-      label: 'Builtraa Network',
+      label: 'CAD, Assets & Network',
       flowIndex: 3,
       icon: Globe2,
-      title: '"Find Your Next Contractor" Across 51 US Regions',
+      title: 'Internal Asset Control + Public Contractor Discovery',
       items: [
-        'Trades: Design & Engineering, PM, Demolition, Earthwork',
-        'Company Types: Architects, Consultants, Engineers, GCs',
-        'Market Sectors: Commercial, Healthcare, Industrial, Infrastructure',
-        'Interactive map covering all 50 US states + DC',
+        'Open DWG/DXF drawings in browser with Layers & Revision Compare',
+        'Standardize Cost Codes, Fleet Vehicles & IT Assets across sites',
+        'Filter vetted Architects, Consultants, Engineers & GCs by trade',
+        'Source qualified partners across 4 sectors & 51 US regions',
       ],
     },
   };
@@ -118,7 +118,7 @@ export default function SlideB2HrNetwork({
           </div>
 
           <div className="lg:col-span-8 flex justify-center">
-            <ProofFlowDiagram activeIndex={current.flowIndex} />
+            <ProofFlowDiagram activeIndex={current.flowIndex} salesClean={true} />
           </div>
         </div>
       </div>
