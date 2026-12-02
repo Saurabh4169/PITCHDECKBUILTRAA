@@ -14,39 +14,51 @@ export default function SlideA2GtmRoadmap({
   const gtmSteps = [
     {
       num: '01',
-      title: 'Direct GC Wedge [CONFIRM]',
-      desc: 'Target mid-market general contractors in primary beachhead market (GCC or US).',
+      title: 'Direct Contractor Wedge',
+      desc: 'Target mid-market general contractors who need fast project, material, and workforce control.',
       icon: Target,
     },
     {
       num: '02',
       title: 'Organic Network Pull',
-      desc: 'GCs invite subcontractors and consultants onto projects, expanding directory density.',
+      desc: 'Contractors invite consultants, suppliers, and trades onto projects—growing directory density.',
       icon: Network,
     },
     {
       num: '03',
       title: 'Multi-Module Expansion',
-      desc: 'Convert project-only accounts into full HR, Payroll, and Material Management.',
+      desc: 'Expand single-project teams into company-wide HR, Payroll, Procurement, and Asset tracking.',
       icon: Layers,
     },
   ];
 
   const roadmap = [
     {
-      phase: 'Now (Built)',
-      title: 'Core ERP + 51-Region US Network',
-      items: ['Project Tools, RFIs, Submittals, Daily Logs', 'Procurement Queue, POs, GRNs, HR & Payroll', 'Builtraa Network public contractor map'],
+      phase: 'Now • Built',
+      title: '52-Module ERP + 51-Region US Network',
+      items: [
+        '14 Project Tools, 13 Daily Logs, Division Budgets & Lock',
+        '13 Material/GRN Modules & 17 HR/Payroll/Visa Modules',
+        'DWG/DXF CAD Viewer & Public US Contractor Map',
+      ],
     },
     {
-      phase: 'Next [CONFIRM]',
-      title: 'Mobile Field & Accounting Sync',
-      items: ['Offline-ready mobile site logs & punch lists', 'Regional payroll/WPS & accounting bridges', 'Automated vendor RFQ comparison'],
+      phase: 'Next • Scale',
+      title: 'Mobile Field & Accounting Bridges',
+      items: [
+        'Offline-ready mobile site logs & punch list capture',
+        'Direct accounting software & regional payroll exports',
+        'Automated vendor RFQ bid comparison matrices',
+      ],
     },
     {
-      phase: 'Future [CONFIRM]',
-      title: 'Cross-Border Network Scale',
-      items: ['Expand Network map beyond 51 US regions', 'Deeper analytics across cost codes & delays', 'Enterprise multi-entity reporting'],
+      phase: 'Future • Expand',
+      title: 'Global Marketplace Liquidity',
+      items: [
+        'Expand Builtraa Network coverage into GCC & global hubs',
+        'Cross-project delay & cost-variance intelligence',
+        'Enterprise multi-entity consolidation & API ecosystem',
+      ],
     },
   ];
 
@@ -70,14 +82,14 @@ export default function SlideA2GtmRoadmap({
           <div className="inline-flex items-center gap-2">
             <span className="h-2.5 w-2.5 rounded-full bg-brand" />
             <span className="font-mono text-xs font-bold uppercase tracking-wider text-brand">
-              {data?.sectionTag || 'Go-to-Market & Roadmap'} • {data?.tag || 'Growth Plan'}
+              {data?.sectionTag || 'Go-to-Market & Roadmap'} • {data?.tag || 'Growth Strategy'}
             </span>
           </div>
           <h2 className="font-heading font-extrabold text-2xl sm:text-3xl md:text-4xl text-ink tracking-tight">
             {data?.headline || 'We acquire contractors via Network profiles and expand into ERP.'}
           </h2>
           <p className="font-sans text-xs sm:text-sm text-charcoal/80">
-            {data?.subheadline || 'Combining direct B2B sales with organic subcontractor onboarding and a 3-horizon product roadmap [CONFIRM].'}
+            {data?.subheadline || 'Combining direct B2B sales with organic subcontractor onboarding and a clear 3-stage product roadmap.'}
           </p>
         </motion.div>
 

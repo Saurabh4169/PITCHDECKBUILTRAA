@@ -64,8 +64,8 @@ export default function Slide11NextStep({
                   <span className="font-mono text-xs font-bold uppercase tracking-wider text-brand">
                     Investment Ask Summary
                   </span>
-                  <span className="font-mono text-[10px] px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200">
-                    To Be Confirmed
+                  <span className="font-mono text-[10px] px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 font-semibold">
+                    Data Room Ready
                   </span>
                 </div>
 

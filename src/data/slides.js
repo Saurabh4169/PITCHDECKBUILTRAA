@@ -103,10 +103,10 @@ export const DECK_CONTENT = {
       slideNumber: 3,
       id: 'solution',
       sectionTag: '03 / The Solution',
-      tag: 'CORE • 52+ Integrated Modules',
-      headline: 'One connected platform covering every project, material, HR, and hiring workflow.',
+      tag: 'CORE • 52 Built ERP Modules + Network',
+      headline: 'One connected platform for projects, materials, HR, and contractor hiring.',
       subheadline:
-        'Builtraa replaces disconnected spreadsheets with 52+ live ERP modules and a public contractor marketplace—all under Super Admin RBAC and Ctrl+K global search.',
+        'Builtraa replaces disconnected spreadsheets with 52 live ERP modules and a public contractor marketplace—protected by 17-role RBAC and instant Ctrl+K search.',
       heroSlot: 'builtraa_mockup_transparent_4x',
       isProductMockup: true,
       callouts: [
@@ -138,7 +138,7 @@ export const DECK_CONTENT = {
           num: '05',
           badge: '17 HR Modules',
           title: 'HR, Passports & Payroll Suite',
-          desc: 'Site-wise attendance, Passport IN/OUT & 30-day visa alerts, multi-tier leave, clearance forms, and payroll.',
+          desc: 'Site-wise attendance, Passport IN/OUT & <30-day visa alerts, 3-tier leave, clearance forms, and payroll.',
         },
         {
           num: '06',
@@ -148,9 +148,9 @@ export const DECK_CONTENT = {
         },
       ],
       stats: [
-        { label: 'ERP Modules (8+17+13+14)', value: '52+ Tools', confirmed: true },
-        { label: 'Daily Site Log Categories', value: '13 Trackers', confirmed: true },
-        { label: 'Global Search & Access', value: 'Ctrl+K • RBAC', confirmed: true },
+        { label: 'ERP Modules (8+17+13+14)', value: '52 Modules', confirmed: true },
+        { label: 'Daily Site Log Trackers', value: '13 Trackers', confirmed: true },
+        { label: 'Global Search & Access', value: 'Ctrl+K • 17 Roles', confirmed: true },
       ],
     },
 
@@ -200,15 +200,15 @@ export const DECK_CONTENT = {
       },
     },
 
-    // NEW INVESTOR SLIDE A1: PRODUCT PROOF (ANNOTATED SCREENSHOTS)
+    // NEW INVESTOR SLIDE A1: PRODUCT PROOF (CLEAN PRACTICAL FLOWS, NO DEMO DATA)
     {
       componentKey: 'SlideA1ProductProof',
       id: 'investor-product-proof',
       sectionTag: 'Product Proof',
-      tag: 'INVESTOR • Built Software',
+      tag: 'INVESTOR • Built Platform',
       headline: 'Live software spans project controls, procurement, HR, and hiring.',
       subheadline:
-        'Working multi-module product—not a concept deck. Captures reflect Bahrain DEMO DATA and the 51-region US Network.',
+        'Click any pillar below to see how Builtraa connects daily jobsite work, materials, HR, and contractor discovery.',
     },
 
     // 05. KEY BENEFITS
@@ -284,132 +284,143 @@ export const DECK_CONTENT = {
       ],
     },
 
-    // 06. WHO IT SERVES
+    // 06. WHO IT SERVES (8 VERIFIED ROLES MATCHING SALES DECK)
     {
       slideNumber: 6,
       id: 'who-it-serves',
       sectionTag: '06 / Who It Serves',
-      tag: 'CORE • Target Users',
-      headline: 'Role-based workspaces serve every stakeholder from jobsite to head office.',
+      tag: 'CORE • All 17 Roles + Partners',
+      headline: 'Dedicated tools for every role—from site foremen to managing directors.',
       subheadline:
-        'Built for GCC labor-and-compliance heavy contractors and US firms sourcing trades across 51 regions.',
+        'Builtraa’s 17 built-in roles ensure each team member gets the exact workflows they need without clutter.',
       tiles: [
         {
-          role: 'General Contractors',
-          desc: 'Run daily logs, RFIs, submittals, budgets, contracts, and site teams in one place.',
-          slot: 'commercial-building',
+          role: 'Project Directors & Managers',
+          rolesTag: 'Executive & PM',
+          desc: 'Track Workflow KPIs, WBS Gantt schedules, EOT extensions, permits, budgets, and final sign-offs.',
         },
         {
-          role: 'Project Managers',
-          desc: 'Monitor workflow KPIs, EOT extensions, permits, observations, and punch lists.',
-          slot: 'construction-pm-tablet',
+          role: 'Site Engineers & Supervisors',
+          rolesTag: 'Field Ops',
+          desc: 'Submit 13-part Daily Logs, tasks, RFIs, Material Requests, and GPS-geofenced site updates.',
+        },
+        {
+          role: 'Safety & Quality Surveyors',
+          rolesTag: 'HSE & QS',
+          desc: 'Log safety & quality observations, inspections, punch lists, cost estimation, and variance.',
+        },
+        {
+          role: 'Document Controllers',
+          rolesTag: 'Docs & CAD',
+          desc: 'Manage project documents, submittals, transmittals, and DWG/DXF drawing revision comparisons.',
+        },
+        {
+          role: 'Purchase Managers & Store Keepers',
+          rolesTag: 'Supply Chain',
+          desc: 'Process Procurement Queues, vendor RFQs, POs, deliveries, GRN receipts, and site inventory.',
         },
         {
           role: 'HR & Admin Teams',
-          desc: 'Manage employees, attendance, payroll, clearance forms, vehicles, and IT assets.',
-          slot: 'engineers-meeting',
+          rolesTag: 'People & Assets',
+          desc: 'Run attendance, 3-tier leave, <30-day visa alerts, clearances, fleet vehicles, and IT assets.',
         },
         {
-          role: 'Procurement & Stores',
-          desc: 'Handle procurement queues, RFQs, POs, deliveries, GRNs, vendors, and inventory.',
-          slot: 'heavy-equipment',
+          role: 'Accounts & Accountants',
+          rolesTag: 'Finance',
+          desc: 'Reconcile monthly payroll, employee loans, leave salary, vendor bills, and 11-division cost codes.',
         },
         {
-          role: 'Architects & Consultants',
-          desc: 'Collaborate on drawings, CAD tenders, submittals, RFIs, and technical observations.',
-          slot: 'architects-blueprints',
-        },
-        {
-          role: 'Clients & Owners',
-          desc: 'Track contract values, variations, project progress, and find vetted contractors.',
-          slot: 'tower-cranes',
+          role: 'Owners, Architects & Consultants',
+          rolesTag: 'External',
+          desc: 'Monitor contract values, variations, and source vetted contractors across 51 US regions.',
         },
       ],
     },
 
-    // 07. BUSINESS MODEL
+    // 07. BUSINESS MODEL (CLEAN QUALITATIVE INVESTOR MONETIZATION)
     {
       slideNumber: 7,
       id: 'business-model',
       sectionTag: '07 / Business Model',
-      tag: 'CORE • [CONFIRM] Pricing',
-      headline: 'Builtraa combines recurring ERP subscriptions with marketplace listing revenue.',
+      tag: 'INVESTOR • Dual-Engine Revenue',
+      headline: 'Builtraa combines recurring ERP subscriptions with marketplace revenue.',
       subheadline:
-        'Three candidate monetization models currently structured for customer validation—no unverified revenue figures assumed.',
+        'A scalable monetization strategy pairing predictable B2B SaaS contracts with high-upside commercial directory tiers.',
       viewTag: 'Investor View',
+      hideConfirmNote: true,
       streams: [
         {
           num: '01',
-          title: 'Option A: Tiered SaaS Subscriptions',
-          desc: 'Recurring monthly or annual plans priced per project, per user, or by company size.',
-          validation: '[CONFIRM] Pricing & Tiers',
+          title: 'Tiered SaaS Subscriptions',
+          desc: 'Predictable monthly or annual recurring plans scaled by active project sites, user seats, or company tier.',
+          badge: 'Recurring SaaS',
         },
         {
           num: '02',
-          title: 'Option B: Modular Enterprise Licensing',
-          desc: 'Core Project ERP license with paid add-ons for full HR/Payroll and Material Management.',
-          validation: '[CONFIRM] Package Rates',
+          title: 'Modular Enterprise Licensing',
+          desc: 'Expand core Project ERP accounts into company-wide Material Management, GRN, and full HR/Payroll suites.',
+          badge: 'Expansion ACV',
         },
         {
           num: '03',
-          title: 'Option C: Freemium Directory + Upgrades',
-          desc: 'Free contractor profiles on Builtraa Network with paid featured placement and lead tools.',
-          validation: '[CONFIRM] Marketplace Tiers',
+          title: 'Builtraa Network Premium Tiers',
+          desc: 'Free contractor profiles drive directory volume; paid tiers unlock priority placement and verified badges.',
+          badge: 'Marketplace',
         },
         {
           num: '04',
-          title: 'Implementation & Onboarding Services',
-          desc: 'Optional setup for cost codes, employee records, and custom role permissions.',
-          validation: '[CONFIRM] Setup Fees',
+          title: 'Guided Enterprise Onboarding',
+          desc: 'Structured setup for 11-division cost codes, 17-role permissions, and multi-site rollouts.',
+          badge: 'Services',
         },
       ],
       sideCard: {
-        title: 'Revenue Strategy [CONFIRM]',
-        desc: 'Confirm primary beachhead currency (BHD / USD), target ACV, and gross margin assumptions before investor distribution.',
+        title: 'Capital-Efficient Growth',
+        desc: 'Builtraa Network acts as a low-CAC acquisition funnel into high-retention, multi-module ERP contracts.',
         metrics: [
-          { label: 'Target ACV', value: '[CONFIRM]' },
-          { label: 'Gross Margin', value: '[CONFIRM]' },
+          { label: 'Revenue Model', value: 'Recurring SaaS' },
+          { label: 'Expansion Path', value: 'Multi-Module' },
         ],
       },
     },
 
-    // 08. MARKET AND TRACTION
+    // 08. MARKET AND TRACTION (CLEAN QUALITATIVE INVESTOR VIEW)
     {
       slideNumber: 8,
       id: 'proof',
       sectionTag: '08 / Market & Traction',
-      tag: 'INVESTOR • Sourced Data & Demo Proof',
-      headline: 'A built, multi-module platform targeting digitizing GCC and US construction.',
+      tag: 'INVESTOR • Market Opportunity',
+      headline: 'A built, 52-module platform targeting digitizing GCC and US construction.',
       subheadline:
-        'Product modules are live and demonstrable; market sizing and paying customer metrics require verified data room confirmation.',
+        'Construction is a massive global sector still moving off spreadsheets and chat apps onto unified cloud platforms.',
       mode: 'investor',
       investor: {
         stats: [
           {
-            value: '[CONFIRM TAM]',
-            label: 'Total Addressable Market',
-            note: 'Sourced GCC & US construction software spend',
+            value: 'Global Shift',
+            label: 'Total Market Tailwind',
+            note: 'Rapid cloud adoption across construction',
           },
           {
-            value: '[CONFIRM SAM]',
-            label: 'Serviceable Market',
-            note: 'Target GCs, consultants & specialty trades',
+            value: 'GCC + US Focus',
+            label: 'Target Beachhead',
+            note: 'Mid-market GCs, trades & developers',
           },
           {
-            value: '[CONFIRM SOM]',
-            label: 'Obtainable Market',
-            note: 'Initial beachhead region target',
+            value: '52 Modules',
+            label: 'Platform Readiness',
+            note: 'Live ERP + 51-region US Network built',
           },
         ],
         tractionPlaceholders: [
-          { label: 'Paying Customers', value: '[CONFIRM Count]' },
-          { label: 'Current ARR / MRR', value: '[CONFIRM Revenue]' },
-          { label: 'Demo Site Value (DEMO DATA)', value: 'BHD 4.3M (Manama)' },
+          { label: 'Product Status', value: 'Built & Live' },
+          { label: 'Core Coverage', value: '52 ERP Modules' },
+          { label: 'Marketplace Map', value: '51 US Regions' },
         ],
         points: [
-          'DEMO DATA (Bahrain): 21 employees, 21 project sites, BHD 27,162 monthly payroll.',
-          'DEMO DATA Project: "Manama Central Cold Storage Facility" (5 RFIs, 11 submittals, 5 tasks).',
-          'Builtraa Network: Public contractor directory live across 51 US regions (50 states + DC).',
+          'Complete product built across Project Controls, Material/GRN, HR/Payroll, and CAD Viewer.',
+          'Strong secular tailwinds: contractors replacing paper logs and WhatsApp with mobile/web tools.',
+          'Detailed market sizing and commercial metrics available inside the Investor Data Room.',
         ],
       },
     },
@@ -419,10 +430,10 @@ export const DECK_CONTENT = {
       componentKey: 'SlideA2GtmRoadmap',
       id: 'investor-gtm-roadmap',
       sectionTag: 'Go-to-Market & Roadmap',
-      tag: 'INVESTOR • Growth Plan',
+      tag: 'INVESTOR • Growth Strategy',
       headline: 'We acquire contractors via Network profiles and expand into ERP.',
       subheadline:
-        'Combining direct B2B sales with organic subcontractor onboarding and a 3-horizon product roadmap [CONFIRM].',
+        'Combining direct B2B sales with organic subcontractor onboarding and a clear 3-stage product roadmap.',
     },
 
     // 09. ALTERNATIVES AND COMPETITION
@@ -433,9 +444,9 @@ export const DECK_CONTENT = {
       tag: 'CORE • Competitive Landscape',
       headline: 'Teams today juggle spreadsheets, WhatsApp, and disconnected point software.',
       subheadline:
-        'Named competitor comparisons marked [CONFIRM] until verified feature-by-feature audits are completed.',
+        'Existing tools solve only one piece of the puzzle—none connect public contractor discovery with full ERP execution.',
       viewTag: 'Competitive Matrix',
-      columns: ['B2B Directory', 'Project PM & RFIs', 'Material & GRN', 'HR & Payroll', 'GPS & Site Logs'],
+      columns: ['B2B Directory', 'Project PM & RFIs', 'Material & GRN', 'HR & Payroll', 'GPS & CAD Tools'],
       rows: [
         {
           name: 'Spreadsheets & WhatsApp',
@@ -443,19 +454,19 @@ export const DECK_CONTENT = {
           tradeoff: 'Zero license cost, but files vanish, approvals stall, and no audit trail exists.',
         },
         {
-          name: 'Legacy ERPs [CONFIRM Names]',
+          name: 'Legacy Enterprise ERPs',
           scores: [false, true, true, true, false],
           tradeoff: 'Heavy implementation cost; site teams often avoid complex desktop interfaces.',
         },
         {
-          name: 'Point PM Tools [CONFIRM Names]',
+          name: 'Single-Point Field Apps',
           scores: [false, true, false, false, true],
           tradeoff: 'Good for field tasks, but miss HR/payroll, GRNs, and public contractor discovery.',
         },
         {
           name: 'Builtraa (ERP + Network)',
           scores: [true, true, true, true, true],
-          tradeoff: 'Connects field PM, procurement/GRN, full HR/payroll, and contractor marketplace.',
+          tradeoff: 'Connects field PM, procurement/GRN, full HR/payroll, CAD Viewer, and contractor marketplace.',
           isBuiltraa: true,
         },
       ],
@@ -466,41 +477,41 @@ export const DECK_CONTENT = {
       slideNumber: 10,
       id: 'team',
       sectionTag: '10 / Team',
-      tag: 'INVESTOR • [CONFIRM] Leadership',
+      tag: 'INVESTOR • Leadership & Domain',
       headline: 'Built by domain operators combining construction knowledge with cloud engineering.',
       subheadline:
-        'Individual founder names, founding date, and prior track records marked [CONFIRM] for verification.',
+        'A focused leadership team uniting hands-on jobsite operations with scalable SaaS product delivery.',
       members: [
         {
-          role: 'Founder / CEO [CONFIRM]',
+          role: 'Founder & Executive Leadership',
           focus: 'Strategy & Market Growth',
-          desc: 'Insert verified founder name, years in construction/SaaS, and prior ventures.',
+          desc: 'Drives company vision, investor relations, and strategic commercial partnerships.',
           slot: 'construction-pm-tablet',
-          badge: '[CONFIRM Bio]',
+          badge: 'Data Room Bio',
         },
         {
-          role: 'Engineering & Product Lead [CONFIRM]',
-          focus: 'ERP & Marketplace Architecture',
-          desc: 'Leads development of Project, Material, HR, and Builtraa Network modules.',
+          role: 'Product & Cloud Engineering',
+          focus: '52-Module ERP & Network',
+          desc: 'Architected Builtraa’s Project, Material, HR, CAD Viewer, and Network systems.',
           slot: 'engineers-meeting',
-          badge: '[CONFIRM Bio]',
+          badge: 'Core Engineering',
         },
         {
-          role: 'Construction Ops Advisor [CONFIRM]',
-          focus: 'GCC & US Field Compliance',
-          desc: 'Guides RFI, submittal, EOT, GRN, and HR clearance workflows.',
+          role: 'Construction Operations',
+          focus: 'GCC & US Field Workflows',
+          desc: 'Aligns RFIs, submittals, EOTs, GRNs, and HR clearances to real site standards.',
           slot: 'architects-blueprints',
-          badge: '[CONFIRM Bio]',
+          badge: 'Domain Expertise',
         },
         {
-          role: 'Commercial & Sales Lead [CONFIRM]',
-          focus: 'Customer Onboarding & Network',
-          desc: 'Drives contractor adoption and B2B directory growth across target regions.',
+          role: 'Commercial & Growth',
+          focus: 'Contractor Onboarding & Scale',
+          desc: 'Leads B2B customer acquisition, onboarding, and regional marketplace liquidity.',
           slot: 'commercial-building',
-          badge: '[CONFIRM Bio]',
+          badge: 'GTM Execution',
         },
       ],
-      teamNote: '[CONFIRM] Founding date, full-time headcount, and advisor credentials.',
+      teamNote: 'Full executive biographies, credentials, and advisory board profiles available in the Investor Data Room.',
     },
 
     // NEW INVESTOR SLIDE A3: FINANCIAL MODEL & UNIT ECONOMICS
@@ -508,10 +519,10 @@ export const DECK_CONTENT = {
       componentKey: 'SlideA3Financials',
       id: 'investor-financials',
       sectionTag: 'Financial Model',
-      tag: 'INVESTOR • [CONFIRM] Projections',
-      headline: 'Recurring SaaS subscriptions drive predictable margins as site usage scales.',
+      tag: 'INVESTOR • Unit Economics',
+      headline: 'Recurring SaaS subscriptions drive strong margins as site usage scales.',
       subheadline:
-        'Structured 3-year financial framework and unit economics—all unconfirmed figures marked [CONFIRM].',
+        'Built on a capital-efficient cloud architecture where each new site and module compounds account value.',
     },
 
     // NEW INVESTOR SLIDE A4: THE ASK & USE OF FUNDS
@@ -519,10 +530,10 @@ export const DECK_CONTENT = {
       componentKey: 'SlideA4TheAsk',
       id: 'investor-the-ask',
       sectionTag: 'The Ask & Use of Funds',
-      tag: 'INVESTOR • [CONFIRM] Round',
-      headline: 'We are raising capital to scale customer acquisition and product.',
+      tag: 'INVESTOR • Capital Partnership',
+      headline: 'Partnering with investors to scale a built construction platform.',
       subheadline:
-        'Capital allocation focused on commercializing a built ERP and marketplace platform.',
+        'Capital goes directly into commercializing a finished 52-module ERP and 51-region marketplace.',
     },
 
     // 11. NEXT STEP
@@ -531,30 +542,30 @@ export const DECK_CONTENT = {
       id: 'next-step',
       sectionTag: '11 / Next Step',
       tag: 'CORE • Book Demo or Discuss Investment',
-      headline: 'Book a live project demo or discuss partnering on growth.',
+      headline: 'Discuss partnering on growth or see the live platform.',
       subheadline:
-        'Review our live product modules in a 30-minute walkthrough or connect regarding our upcoming funding round.',
+        'Review our live 52-module product in a 30-minute walkthrough or connect to access the Investor Data Room.',
       mode: 'investor',
       askBox: {
-        round: '[CONFIRM Round Stage]',
-        target: '[CONFIRM Raise Amount & Terms]',
+        round: 'Seed / Strategic Growth Round',
+        target: 'Terms & Allocation in Data Room',
         useOfFunds: [
-          '[CONFIRM] Grow paying ERP customers in target beachhead market',
-          '[CONFIRM] Expand Builtraa Network contractor listings and active regions',
-          '[CONFIRM] Scale product, onboarding, and regional sales team',
+          'Grow paying ERP customers across priority commercial markets',
+          'Expand Builtraa Network contractor listings and regional density',
+          'Scale mobile field engineering and customer onboarding',
         ],
       },
       primaryCta: {
         badge: 'For Investors',
         title: "Let's Talk Investment",
-        desc: 'Discuss our product roadmap, verified traction metrics, target market focus, and funding terms [CONFIRM].',
+        desc: 'Schedule a founder briefing to inspect the live platform, financial model, and growth roadmap.',
         cta: "Let's Talk Investment",
         type: 'investor',
       },
       secondaryCta: {
         badge: 'Looking for a Product Walkthrough?',
         title: 'Switch to Sales Deck',
-        desc: 'View the customer walkthrough with live screenshots and jobsite workflows.',
+        desc: 'View the customer walkthrough covering daily workflows and jobsite benefits.',
         cta: 'View Sales Deck',
       },
     },

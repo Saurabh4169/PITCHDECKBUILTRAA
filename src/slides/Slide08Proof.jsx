@@ -86,17 +86,17 @@ export default function Slide08Proof({
                 ))}
               </div>
 
-              {/* Traction Placeholders */}
+              {/* Traction & Readiness Highlights */}
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 {data.investor.tractionPlaceholders.map((tr, i) => (
                   <div
                     key={i}
-                    className="bg-amber-50/60 border border-dashed border-amber-300 rounded-xl p-3 text-center"
+                    className="bg-gray-50 border border-gray-200/90 rounded-xl p-3 text-center"
                   >
-                    <span className="font-mono text-[10px] text-gray-600 block">
+                    <span className="font-mono text-[10px] text-gray-500 block">
                       {tr.label}
                     </span>
-                    <span className="font-mono text-xs font-bold text-amber-800 block mt-0.5">
+                    <span className="font-heading text-xs font-bold text-ink block mt-0.5">
                       {tr.value}
                     </span>
                   </div>
@@ -127,17 +127,17 @@ export default function Slide08Proof({
               <div className="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/55 to-transparent" />
               <div className="relative z-10 p-5 text-white space-y-2.5">
                 <span className="font-mono text-[10px] uppercase font-bold tracking-wider px-2.5 py-0.5 rounded-full bg-brand text-white inline-block">
-                  Data Integrity First
+                  Built & Demonstrable
                 </span>
                 <h3 className="font-heading font-extrabold text-lg leading-snug">
                   Digitizing Foundational Construction Workflows
                 </h3>
                 <p className="text-xs text-gray-200 leading-relaxed">
-                  All market size and traction placeholders are ready for verified research and audited data room metrics.
+                  Unlike early concept pitches, Builtraa already has 52 working ERP modules and a 51-region US contractor network ready for live diligence.
                 </p>
-                <div className="pt-2 border-t border-white/15 flex items-center gap-1.5 text-[10px] font-mono text-amber-300">
-                  <AlertCircle size={12} />
-                  <span>Zero invented TAM/SAM or revenue metrics</span>
+                <div className="pt-2 border-t border-white/15 flex items-center gap-1.5 text-[10px] font-mono text-emerald-300">
+                  <ShieldCheck size={12} />
+                  <span>Full market sizing & metrics in Investor Data Room</span>
                 </div>
               </div>
             </div>

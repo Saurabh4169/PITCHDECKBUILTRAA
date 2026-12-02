@@ -4,29 +4,29 @@ import Slide from '../components/Slide';
 import ProofFlowDiagram from '../components/visuals/ProofFlowDiagram';
 import { ShieldCheck, LayoutDashboard, Package, Users, Globe2 } from 'lucide-react';
 
-const SCREENS = [
+const MODULES = [
   {
-    slot: 'project-dashboard',
-    title: 'Project Dashboard (DEMO DATA)',
-    badge: 'BHD 4.3M • Manama Cold Storage',
+    id: 'project-dashboard',
+    title: 'Project Command & Cost Control',
+    badge: '14 Project Tools + 13 Daily Logs',
     icon: LayoutDashboard,
   },
   {
-    slot: 'procurement',
-    title: 'Material & Procurement Queue',
-    badge: 'Supply Chain Control',
+    id: 'procurement',
+    title: 'Zero-Leakage Material Supply Chain',
+    badge: '13 Material & GRN Modules',
     icon: Package,
   },
   {
-    slot: 'hr-dashboard',
-    title: 'HR & Payroll Suite (DEMO DATA)',
-    badge: '21 Employees • BHD 27,162 Payroll',
+    id: 'hr-dashboard',
+    title: 'GPS Attendance, Visas & Payroll',
+    badge: '17 HR & Compliance Modules',
     icon: Users,
   },
   {
-    slot: 'directory',
-    title: 'Builtraa Network Marketplace',
-    badge: '51 US Regions Map',
+    id: 'directory',
+    title: 'CAD Viewer, Assets & Network',
+    badge: '8 Admin Tools + 51 US Regions',
     icon: Globe2,
   },
 ];
@@ -45,7 +45,7 @@ export default function SlideA1ProductProof({
     <Slide
       page={slideNumber}
       totalPages={totalSlides}
-      viewTag="INVESTOR • System Architecture"
+      viewTag="INVESTOR • Platform Architecture"
       theme="white"
       currentTrack={currentTrack}
       onSelectTrack={onSelectTrack}
@@ -68,7 +68,7 @@ export default function SlideA1ProductProof({
             {data?.headline || 'Live software spans project controls, procurement, HR, and hiring.'}
           </h2>
           <p className="font-sans text-xs sm:text-sm text-charcoal/80">
-            {data?.subheadline || 'Working multi-module product—not a concept deck. Flows reflect Bahrain DEMO DATA and the 51-region US Network.'}
+            {data?.subheadline || 'Click any pillar below to see how Builtraa connects daily jobsite work, materials, HR, and contractor discovery.'}
           </p>
         </motion.div>
 
@@ -76,12 +76,12 @@ export default function SlideA1ProductProof({
           {/* Left: 4 Module Selectors */}
           <div className="lg:col-span-4 flex flex-col justify-between gap-2">
             <div className="space-y-2">
-              {SCREENS.map((s, idx) => {
-                const Icon = s.icon;
+              {MODULES.map((m, idx) => {
+                const Icon = m.icon;
                 const isActive = selected === idx;
                 return (
                   <motion.button
-                    key={s.slot}
+                    key={m.id}
                     whileHover={{ x: 3 }}
                     onClick={() => setSelected(idx)}
                     className={`w-full p-3 rounded-2xl border text-left transition-all cursor-pointer ${
@@ -92,14 +92,14 @@ export default function SlideA1ProductProof({
                   >
                     <div className="flex items-center gap-2 mb-1">
                       <Icon size={15} className={isActive ? 'text-white' : 'text-brand'} />
-                      <span className="font-heading font-bold text-xs sm:text-sm">{s.title}</span>
+                      <span className="font-heading font-bold text-xs sm:text-sm">{m.title}</span>
                     </div>
                     <span
                       className={`inline-block font-mono text-[10px] px-2 py-0.5 rounded-full ${
                         isActive ? 'bg-white/20 text-white' : 'bg-gray-100 text-gray-600'
                       }`}
                     >
-                      {s.badge}
+                      {m.badge}
                     </span>
                   </motion.button>
                 );
@@ -108,13 +108,13 @@ export default function SlideA1ProductProof({
 
             <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-2.5 flex items-center gap-2 text-[11px] text-emerald-800">
               <ShieldCheck size={15} className="text-emerald-600 flex-shrink-0" />
-              <span>Interactive Flowcharts • DEMO DATA Labeled</span>
+              <span>52 Built ERP Modules + 51-Region Network</span>
             </div>
           </div>
 
-          {/* Right: Interactive Flowchart Diagram */}
+          {/* Right: Clean Operational Flowchart (No Demo Data) */}
           <div className="lg:col-span-8 flex justify-center">
-            <ProofFlowDiagram activeIndex={selected} />
+            <ProofFlowDiagram activeIndex={selected} salesClean={true} />
           </div>
         </div>
       </div>
