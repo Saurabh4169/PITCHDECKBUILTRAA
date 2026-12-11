@@ -191,7 +191,7 @@ export default function Slide03Solution({
 
           return (
             <>
-              <div className="hidden lg:block w-full max-w-[1060px] h-[310px] mx-auto relative select-none">
+              <div className="hidden lg:block w-full max-w-[1060px] h-[310px] mx-auto mt-12 relative select-none">
                 <svg
                   viewBox="0 0 1060 310"
                   className="absolute inset-0 w-full h-full pointer-events-none"
