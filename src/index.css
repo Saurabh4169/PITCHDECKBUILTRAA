@@ -178,3 +178,17 @@ input[type='range']::-moz-range-thumb {
     transition: none !important;
   }
 }
+
+/* Slightly smaller, single-line slide headings in Sales Deck only */
+@media (min-width: 768px) {
+  .sales-deck-stage main h2 {
+    font-size: 1.67rem !important;
+    line-height: 1.2 !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  .sales-deck-stage main h2 {
+    white-space: nowrap !important;
+  }
+}

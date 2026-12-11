@@ -1,12 +1,16 @@
-# Builtraa — Construction Project Delivery & Professional Network Pitch Deck
+# Builtraa — Dual-Track Interactive Pitch & Sales Deck
 
-A premium, projector-readable React 18 presentation deck for **Builtraa**, custom engineered with **Vite**, **Tailwind CSS**, and **Framer Motion**, inspired by the **Cakrawala** construction presentation architecture.
+A responsive, dual-track React 18 presentation application for **Builtraa** (and **UXDLab**), built with **Vite 5**, **Tailwind CSS 3**, **Framer Motion 11**, and **Lucide React**.
+
+It powers two tailored presentations from a single codebase:
+- **Investor Deck (`15` Slides):** Market opportunity, business model, product proof, GTM roadmap, financial model, and investment ask.
+- **Sales Deck (`14` Slides):** Practical jobsite workflows, live ERP walkthroughs, role-based access, comparisons, onboarding, and demo booking.
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
-### 1. Installation
+### 1. Install Dependencies
 ```bash
 npm install
 ```
@@ -15,151 +19,117 @@ npm install
 ```bash
 npm run dev
 ```
-Open [http://localhost:5173](http://localhost:5173) in your browser.
+Configured in `vite.config.js` to run on **`http://localhost:3000/`** (with `host: true` for local network testing).
 
-### 3. Production Build
+### 3. Production Build & Preview
 ```bash
 npm run build
+npm run preview
 ```
-Generates a static distribution in `/dist/` ready to be hosted on Vercel, Netlify, Cloudflare Pages, or AWS S3.
+Outputs the production bundle to `dist/`.
 
 ### 4. Print / Export to PDF
-- Click the **Print** button (printer icon) on the floating bottom dock, or press `Ctrl + P` / `Cmd + P`.
-- Select **Landscape**, **Save as PDF**, **Margins: None**, and enable **Background Graphics**.
-- The print stylesheet ensures:
-  - Exact 1280×720 aspect ratio per page.
-  - Page breaks between slides (`break-after: page`).
-  - Animations and interactive navigation docks hidden.
-  - Crisp typography and vibrant vector accents preserved.
+- Press `Ctrl + P` (`Cmd + P` on macOS), choose **Landscape**, **Margins: None**, and enable **Background Graphics**.
+- Print styles in `src/index.css` format each `.slide-stage` to `1280×720` with page breaks and hide interactive navigation controls.
 
 ---
 
-## ⌨️ Navigation & Controls
+## Navigation & Controls
 
-| Action | Controls |
+| Feature | How It Works |
 | :--- | :--- |
-| **Next Slide** | `Right Arrow` (`→`), `Space`, `Page Down`, or click `>` |
-| **Previous Slide** | `Left Arrow` (`←`), `Page Up`, or click `<` |
-| **First / Last Slide** | `Home` / `End` |
-| **Toggle Fullscreen** | `F` key or click Fullscreen icon |
-| **Touch Swiping** | Swipe left / right on mobile or touchscreens |
-| **Direct Deep Link** | Navigate directly via URL hashes, e.g. `#slide-1` to `#slide-11` |
+| **Track Switching** | Top-right `AudienceSelector` toggles between **Investor Deck** and **Sales Deck** and always resets to **Page 01**. |
+| **Home Button** | Home icon on the bottom floating `NavControls` bar jumps directly to **Page 01** from any slide. |
+| **Slide Navigation** | `<` / `>` buttons, `ArrowLeft` / `ArrowRight`, `Space`, `PageUp` / `PageDown`, `Home` / `End`, or touch swipe on mobile. |
+| **Fullscreen** | `F` key or Fullscreen icon in `NavControls`. |
+| **Deep Linking** | URL hash syncs automatically: `#track=investor&slide=1` .. `#track=investor&slide=15` and `#track=sales&slide=1` .. `#track=sales&slide=14`. |
 
 ---
 
-## 🎨 Design System & Cakrawala Architecture
+## Slide Structure
 
-- **Primary Brand Accent**: Pink-red `#F5155A` (from official Builtraa logo).
-- **Secondary Dark**: Charcoal `#595959` and near-black `#1F1F23`.
-- **White Dominance**: Clean white (`#FFFFFF`, `#FFFDFA`, `#F4F4F5`) with a 4% subtle blueprint construction grid for 85%+ of the deck.
-- **Alternating Rhythm**: Full-bleed `#F5155A` accent band slides specifically placed on **Slide 02 (Problem)** and **Slide 11 (Next Step)** for dynamic pacing.
-- **Signature Notched-Corner Language**: Cards and image frames use diagonal notched corners (`clip-path: polygon(...)`) with an offset accent-colored frame behind them.
-- **Header & Footer**: Real Builtraa logo top-left, 3 rounded window dots top-right in accent color, thin hatched progress track and `"Page 03"` counter at bottom.
-- **Projector Readability**: Headings sized 44–56px, body text 20–24px on a 1280×720 stage, clearly legible from 5+ meters.
+### Investor Deck (`15` Slides — `DECK_CONTENT.investor`)
 
----
+| Page | Section Tag | Component | Purpose & Visuals |
+| :---: | :--- | :--- | :--- |
+| **01** | `01 / Title: Builtraa` | `Slide01Title.jsx` | Hero cover with typewriter eyebrow, masked word-by-word headline (`Building the Digital Backbone of Construction.`), pink gradient shimmer + self-drawing underline, capability chips, text-only CTAs, fading blueprint grid, and split laptop/phone mockup. |
+| **02** | `02 / The Problem` | `Slide02Problem.jsx` | 2×3 problem cards paired with a minimal "Fragmentation Gap" symbol diagram (Investor view only). |
+| **03** | `03 / The Solution` | `Slide03Solution.jsx` | Card-free 3×2 editorial grid with hairline dividers and inline stat strip (`52 Modules`, `13 Trackers`, `Ctrl+K • 17 Roles`). |
+| **04** | `04 / How It Works` | `Slide04HowItWorks.jsx` | 4-phase interactive cycle diagram (`CycleDiagram.jsx`) from site request to payroll. |
+| **05** | `05 / Product Proof` | `SlideA1ProductProof.jsx` | Interactive 4-pillar product walkthrough with real workflow proof. |
+| **06** | `06 / Key Benefits` | `Slide05KeyBenefits.jsx` | 6 minimal selector rows paired with an open, card-free 3-step vertical outcome timeline (`Trigger` → `Process` → `Outcome`). |
+| **07** | `07 / Who It Serves` | `Slide06WhoItServes.jsx` | Coverage across 17 built-in roles and external stakeholders. |
+| **08** | `08 / Business Model` | `Slide07BusinessModel.jsx` | Proposed dual-engine revenue options (`Core ERP Licensing`, `Modular Expansion`, `Network Directory Tiers`, `Enterprise Onboarding`) with a clean vector symbol diagram. |
+| **09** | `09 / Market & Traction` | `Slide08Proof.jsx` | Compact left readiness summary paired with a 5-node circular radial infographic (`Global Cloud Shift` → `Investor Data Room`). |
+| **10** | `10 / Market Opportunity` | `SlideMarketOpportunity.jsx` | Concentric `TAM` / `SAM` / `SOM` diagram (`$11.7B+` → `$24.7B` by 2034, `~10.2%` CAGR, `31%–40%` North America share, `52 + 51` live scope) using sourced industry data. |
+| **11** | `11 / Go-to-Market & Roadmap` | `SlideA2GtmRoadmap.jsx` | Land-and-expand GTM strategy and product/market expansion phases. |
+| **12** | `12 / Alternatives` | `Slide09Alternatives.jsx` | Feature comparison matrix: Spreadsheets/WhatsApp, Legacy ERPs, Point Apps vs. Builtraa. |
+| **13** | `13 / Financial Model` | `SlideA3Financials.jsx` | B2B ERP licensing levers and 3-stage scaling path. |
+| **14** | `14 / The Ask & Use of Funds` | `SlideA4TheAsk.jsx` | Partnership overview and capital allocation focus areas (exact terms in Investor Data Room). |
+| **15** | `15 / Next Step` | `Slide11NextStep.jsx` | Live walkthrough & Investor Data Room call-to-action with contact modal. |
 
-## 🖼️ Complete AI Image Prompt List
+### Sales Deck (`14` Slides — `DECK_CONTENT.sales`)
 
-Every image slot is powered by the `<Photo slot="..." />` component. Drop your generated image into `/public/images/<slot>.png` (or `.jpg`). If absent, a tasteful grey architectural placeholder displaying the slot name and recommended dimensions is shown automatically.
-
-> **Global Style Guide for Image Generation**: Photorealistic, 8k resolution, natural daylight, real-world active commercial jobsites across India/Middle East/US mix, diverse professionals wearing white hardhats and high-visibility safety vests, shallow depth of field, clean uncluttered backgrounds, no text, no synthetic watermarks.
-
-| Slide | Slot Name | Aspect Ratio | Dimensions | Transparent / Cut-Out? | Ready-to-Paste AI Prompt |
-| :--- | :--- | :---: | :---: | :---: | :--- |
-| **01** | `s01-hero` | 1:1 or 4:3 | 800 × 800 px | No | `Cinematic medium shot of a modern high-rise commercial construction site at golden hour, tower cranes in soft-focus background, clean steel framing, atmospheric natural sunlight, hyper-realistic, 8k photography, Hasselblad --ar 1:1` |
-| **03** | `s03-hero` | 3:4 | 600 × 800 px | **Yes (Cut-out PNG)** | `Full-body cutout on transparent background of a confident female lead structural engineer in blue safety overalls and yellow hard hat holding an open modern laptop, looking towards viewer, studio lighting, photorealistic, no background, isolated on alpha transparent PNG --ar 3:4` |
-| **05** | `s05-col1` | 4:3 | 500 × 380 px | No | `Macro detail photo of an architect and site manager reviewing blue architectural blueprints and digital tablet on a clean wooden jobsite worktable, natural daylight, photorealistic --ar 4:3` |
-| **05** | `s05-col2` | 4:3 | 500 × 380 px | No | `Commercial construction site superintendent in white hardhat using a rugged smartphone on active site, background blurred concrete columns, photorealistic, 8k --ar 4:3` |
-| **05** | `s05-col3` | 4:3 | 500 × 380 px | No | `Organized construction logistics yard with delivery truck unloading structural steel rebar, site foreman checking digital inventory clipboard, photorealistic --ar 4:3` |
-| **05** | `s05-col4` | 4:3 | 500 × 380 px | No | `Two commercial trade contractors in high-visibility safety gear shaking hands on an engineered building floor, trusted partnership, bright daylight --ar 4:3` |
-| **06** | `s06-tile1` | 1:1 | 400 × 400 px | No | `Portrait of a senior male project director in grey suit jacket wearing a white executive construction hardhat, standing in front of glass high-rise, photorealistic --ar 1:1` |
-| **06** | `s06-tile2` | 1:1 | 400 × 400 px | No | `Portrait of a young female civil engineer wearing a safety vest and yellow helmet holding measuring instruments on a jobsite, smiling, realistic --ar 1:1` |
-| **06** | `s06-tile3` | 1:1 | 400 × 400 px | No | `Portrait of a warehouse and materials procurement manager holding a digital barcode scanner in a modern construction supply depot, realistic --ar 1:1` |
-| **06** | `s06-tile4` | 1:1 | 400 × 400 px | No | `Portrait of a corporate construction accounts specialist in a bright modern office overlooking urban development, photorealistic --ar 1:1` |
-| **06** | `s06-tile5` | 1:1 | 400 × 400 px | No | `Portrait of a specialty MEP trade contractor wearing protective goggles and work gear, confident stance on site, photorealistic --ar 1:1` |
-| **06** | `s06-tile6` | 1:1 | 400 × 400 px | No | `Portrait of a commercial real estate developer in professional attire overlooking an architectural development model, realistic --ar 1:1` |
-| **07** | `s07-image` | 4:5 | 700 × 900 px | No | `Low angle architectural view of a soaring glass-and-steel skyscraper under construction against clean blue sky, geometric crane silhouette, ultra-sharp detail --ar 4:5` |
-| **10** | `s10-member1` | 4:5 | 500 × 600 px | No | `Executive portrait of a corporate executive in professional dark attire, neutral studio lighting, subtle construction architectural motif in background, high contrast --ar 4:5` |
-| **10** | `s10-member2` | 4:5 | 500 × 600 px | No | `Executive portrait of a technology lead and software architect, smart casual attire, confident modern look, professional studio lighting --ar 4:5` |
-| **10** | `s10-member3` | 4:5 | 500 × 600 px | No | `Executive portrait of an operations and logistics director, professional posture, neutral clean background --ar 4:5` |
-| **10** | `s10-member4` | 4:5 | 500 × 600 px | No | `Distinguished senior construction industry advisor with grey hair, warm professional demeanor, studio portrait --ar 4:5` |
-
----
-
-## 💻 Real Product Screenshot Slots
-
-Product screenshots are strictly separated from marketing photography and must be real platform captures. Place your PNG/JPG files in `/public/screens/`:
-
-| Slot | File Path | Workspace Screen | Recommended Resolution |
-| :--- | :--- | :--- | :--- |
-| `dashboard` | `/public/screens/dashboard.png` | Project Command Hub & KPIs | 1200 × 750 px |
-| `materials` | `/public/screens/materials.png` | Material Procurement, RFQs & POs | 1200 × 750 px |
-| `daily-logs` | `/public/screens/daily-logs.png` | Daily Jobsite Activity, Manpower & Weather Log | 1200 × 750 px |
-| `network` | `/public/screens/network.png` | 51-Region Trade Directory & Contractor Profiles | 1200 × 750 px |
+| Page | Section Tag | Component | Purpose |
+| :---: | :--- | :--- | :--- |
+| **01** | `01 / Title: Builtraa` | `Slide01Title.jsx` | Sales-focused cover view (`Build together, deliver on time.`) with track switcher and split devices mockup. |
+| **02** | `02 / The Problem` | `Slide02Problem.jsx` | Daily jobsite challenges across approvals, logs, materials, payroll, and hiring. |
+| **03** | `03 / The Solution` | `Slide03Solution.jsx` | 6-node horizontal alternating circle-chain diagram in plain everyday language. |
+| **04** | `04 / How It Works` | `Slide04HowItWorks.jsx` | 4-step operational workflow from site request to payroll. |
+| **05** | `05 / Project & Material Walkthrough` | `SlideB1ProjectProcurement.jsx` | Daily logs, RFIs, material requests, RFQs, POs, and GRNs on one screen. |
+| **06** | `06 / HR, Admin & Network` | `SlideB2HrNetwork.jsx` | Internal HR/payroll automation and public contractor sourcing. |
+| **07** | `07 / Key Benefits` | `Slide05KeyBenefits.jsx` | Six practical outcomes for site, store, HR, and finance teams. |
+| **08** | `08 / Who It Serves` | `Slide06WhoItServes.jsx` | Role-specific views for all 17 built-in roles and external partners. |
+| **09** | `09 / Business Model` | `Slide07BusinessModel.jsx` | Modular adoption path tailored to active sites and team size. |
+| **10** | `10 / Product Proof` | `Slide08Proof.jsx` | Interactive 4-workflow selector (`ProofFlowDiagram.jsx`) covering PM, Procurement, HR, and CAD/Network. |
+| **11** | `11 / Use Cases & Security` | `SlideB3UseCaseSecurity.jsx` | Real construction use cases, 17-role RBAC permissions, audit trails, and `Ctrl+K` search. |
+| **12** | `12 / Alternatives` | `Slide09Alternatives.jsx` | Before & After comparison against spreadsheets, legacy ERPs, and point apps. |
+| **13** | `13 / Onboarding & FAQ` | `SlideB4OnboardingFaq.jsx` | Low-disruption rollout steps and common buyer questions. |
+| **14** | `14 / Next Step` | `Slide11NextStep.jsx` | 30-minute personalized demo walkthrough booking. |
 
 ---
 
-## ⚠️ `[NEEDS CONFIRMATION]` Matrix
+## Verified Product Fixtures & Data Integrity
 
-To uphold institutional integrity, zero metrics, customer logos, or founder backgrounds have been fabricated. All items requiring founder sign-off are explicitly flagged in code and UI with an amber dashed `[NEEDS CONFIRMATION]` chip:
-
-| Slide # | Slide Title | Element / Claim | Current Deck State | Action Required From Founder |
-| :---: | :--- | :--- | :--- | :--- |
-| **02** | Problem | Industry Waste / Cost Metrics | No synthetic statistics shown | Provide validated industry study citations if quantified metrics are desired. |
-| **03** | Solution | "17 Roles" & "50+ Modules" | Flagged with `[NEEDS CONFIRMATION]` | Verify exact count of supported user roles and active platform modules. |
-| **07** | Business Model | SaaS Tiers & Commission Rates | Marked as pending board approval | Finalize subscription tiers, seat limits, and directory placement pricing. |
-| **08** | Proof | TAM / SAM / SOM Market Sizing | Flagged under Investor View | Insert approved market sizing model and research source citations. |
-| **08** | Proof | Real Platform Screenshots | ScreenshotFrame waiting for files | Capture real dashboard, materials, site logs, and directory screens. |
-| **10** | Team | Founder Names, Bios & LinkedIn Links | Flagged with `[NEEDS CONFIRMATION]` | Insert founder full names, headshots, and approved biographical summaries. |
-| **11** | Next Step | Demo & Investor Email Inboxes | Marked `demo@builtraa.com` / `investors@builtraa.com` | Confirm official scheduling link (e.g. Calendly) and monitored email addresses. |
+All product counts and workflow details in `src/data/slides.js` reflect verified Builtraa platform capabilities:
+- **52 Live ERP Modules:** `8` Administration + `17` HR Management + `13` Material Management + `14` Project Tools (`9` Management + `5` Financials & Quality).
+- **Daily Field & Access Controls:** `13` Daily Site Log trackers, `17` built-in RBAC roles, `11` work division cost codes, `Ctrl+K` global module search, and in-browser DWG/DXF CAD Viewer.
+- **Builtraa Network:** Public B2B contractor directory mapped across `51` US regions.
+- **Sourced Industry Market Data (Investor Slide 10):** `$11.7B+` global construction management software market projected to reach `$24.7B` by 2034 at `~10.2%` CAGR, with North America holding `31%–40%` share (*Grand View Research & Fortune Business Insights, 2025–2034*).
+- **No Fabricated Company Metrics:** Unconfirmed founder bios, billing cycles, revenue figures, and investment terms are never invented; commercial specifics are referenced to the Investor Data Room.
 
 ---
 
-## 📁 Source Code Structure
+## Project Structure
 
-```
+```text
 PitchDeckBuiltraa/
+├── index.html                  # App entry HTML & Google Fonts
+├── vite.config.js              # Vite config (dev server on port 3000)
+├── tailwind.config.js          # Brand tokens (brand, ink, charcoal, font families)
 ├── public/
-│   ├── logo.png              # Real Builtraa brand logo
-│   ├── images/               # AI-generated site & portrait photos
-│   └── screens/              # Real product UI screenshots
-├── src/
-│   ├── data/
-│   │   └── slides.js         # Single source of truth for all 11 slide texts & configs
-│   ├── hooks/
-│   │   ├── useDeck.js        # Keyboard, touch swipe, fullscreen & URL hash sync
-│   │   └── useScale.js       # 16:9 stage scaling (1280x720) & responsive stack
-│   ├── components/
-│   │   ├── Deck.jsx          # Stage wrapper & Framer Motion transitions
-│   │   ├── Slide.jsx         # Cakrawala master layout, grid & crosshairs
-│   │   ├── Header.jsx        # Logo top-left + accent window dots top-right
-│   │   ├── Footer.jsx        # Hatched progress track + Page 03 counter
-│   │   ├── NotchCard.jsx     # Diagonal cut corner with offset accent shadow
-│   │   ├── NotchPhoto.jsx    # Image container with notched frame & offset
-│   │   ├── Photo.jsx         # AI photo slot with graceful architectural fallback
-│   │   ├── StatBand.jsx      # Projector-readable bold stat ribbon
-│   │   ├── IconSquare.jsx    # Notched square icon badge
-│   │   ├── CycleDiagram.jsx  # 4-node circular workflow diagram
-│   │   ├── ScreenshotFrame.jsx # Real screenshot container with browser chrome
-│   │   ├── Placeholder.jsx   # [NEEDS CONFIRMATION] amber badge
-│   │   └── NavControls.jsx   # Minimal floating scrubber & controls dock
-│   ├── slides/
-│   │   ├── Slide01Title.jsx
-│   │   ├── Slide02Problem.jsx
-│   │   ├── Slide03Solution.jsx
-│   │   ├── Slide04HowItWorks.jsx
-│   │   ├── Slide05KeyBenefits.jsx
-│   │   ├── Slide06WhoItServes.jsx
-│   │   ├── Slide07BusinessModel.jsx
-│   │   ├── Slide08Proof.jsx
-│   │   ├── Slide09Alternatives.jsx
-│   │   ├── Slide10Team.jsx
-│   │   └── Slide11NextStep.jsx
-│   ├── App.jsx               # App container
-│   ├── main.jsx              # React DOM mounting
-│   └── index.css             # Tailwind base & Cakrawala clip-paths
-├── tailwind.config.js        # Brand color tokens & typography scales
-├── vite.config.js            # Vite build configuration
-└── package.json              # Dependencies
+│   ├── logo.png                # Builtraa brand logo
+│   ├── uxdlab-logo.png         # UXDLab transparent wordmark logo
+│   ├── images/
+│   │   ├── hero-laptop-clean.png   # Isolated MacBook Pro ERP mockup
+│   │   ├── hero-phone-clean.png    # Isolated iPhone mobile mockup
+│   │   └── ...                     # Supporting photography & cutouts
+│   └── screens/                # Real Builtraa dashboard & network captures
+└── src/
+    ├── App.jsx                 # Root app & component registry (COMPONENT_MAP)
+    ├── index.css               # Blueprint grid, hatched tracks, print & Sales Deck heading rules
+    ├── data/
+    │   └── slides.js           # Single source of truth for TRACKS & DECK_CONTENT (investor + sales)
+    ├── hooks/
+    │   └── useDeck.js          # Track state, hash routing, keyboard/touch nav, fullscreen, drawer
+    ├── components/
+    │   ├── Deck.jsx            # Full-viewport stage & Framer Motion slide transitions
+    │   ├── Slide.jsx           # Master slide wrapper (header, main content, footer, grid)
+    │   ├── Header.jsx          # Dual logos (Builtraa | uxdlab) & AudienceSelector
+    │   ├── Footer.jsx          # Metadata footer with optional Page number hiding
+    │   ├── NavControls.jsx     # Floating bottom bar (Home, Prev, Counter, Next, Fullscreen)
+    │   ├── CycleDiagram.jsx    # 4-phase interactive cycle diagram
+    │   ├── presentation/       # AudienceSelector, SlideOverviewDrawer, ContactModal
+    │   └── visuals/            # ProofFlowDiagram & supporting visualizers
+    └── slides/                 # Slide01Title..Slide11NextStep, SlideA1..A4, SlideB1..B4, SlideMarketOpportunity
 ```

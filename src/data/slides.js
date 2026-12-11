@@ -566,7 +566,7 @@ export const DECK_CONTENT = {
       id: 'problem',
       sectionTag: '02 / The Problem',
       tag: 'CORE • Daily Jobsite Challenges',
-      headline: 'Why construction teams lose time, money, and visibility every week.',
+      headline: 'Why construction teams lose time and margin every week.',
       subheadline:
         'When your site team, warehouse, HR, and contractors use separate tools, small delays quickly turn into expensive project bottlenecks.',
       cards: [
@@ -616,7 +616,7 @@ export const DECK_CONTENT = {
       id: 'solution',
       sectionTag: '03 / The Solution',
       tag: 'CORE • 52+ Live Tools',
-      headline: 'One platform for projects, budgets, materials, HR, and hiring.',
+      headline: 'One platform for projects, budgets, materials, and HR.',
       subheadline:
         'Replace scattered spreadsheets and chat apps with 52+ live tools—built for site engineers, storekeepers, HR, and management.',
       heroSlot: 'construction-pm-tablet',
@@ -672,7 +672,7 @@ export const DECK_CONTENT = {
       id: 'how-it-works',
       sectionTag: '04 / How It Works',
       tag: 'CORE • 4-Step Workflow',
-      headline: 'One connected workflow takes projects from site request to payroll.',
+      headline: 'One connected workflow from site request to payroll.',
       subheadline:
         'Keep site engineers, procurement officers, HR, and project managers working from the same live records.',
       nodes: [
@@ -718,7 +718,7 @@ export const DECK_CONTENT = {
       id: 'sales-project-procurement',
       sectionTag: '05 / Project & Material Walkthrough',
       tag: 'CUSTOMER • Core ERP',
-      headline: 'Keep daily logs, RFIs, materials, and GRNs on one screen.',
+      headline: 'Daily logs, RFIs, materials, and GRNs on one screen.',
     },
 
     // NEW SALES SLIDE B2: HR, ADMIN & BUILTRAA NETWORK WALKTHROUGH
@@ -727,7 +727,7 @@ export const DECK_CONTENT = {
       id: 'sales-hr-network',
       sectionTag: '06 / HR, Admin & Network',
       tag: 'CUSTOMER • Workforce & Hiring',
-      headline: 'Automate HR payroll internally and source contractors publicly.',
+      headline: 'Automate HR payroll and source contractors in one place.',
     },
 
     // 05. KEY BENEFITS (SALES - SHARPENED VERIFIED CAPABILITIES)
@@ -736,7 +736,7 @@ export const DECK_CONTENT = {
       id: 'key-benefits',
       sectionTag: '07 / Key Benefits',
       tag: 'CUSTOMER • Practical Outcomes',
-      headline: 'Six practical outcomes your site, store, HR, and finance teams gain.',
+      headline: 'Six practical outcomes for site, store, HR, and finance.',
       subheadline:
         'Click any benefit below to see how Builtraa connects daily field actions into clean, automated results.',
       cards: [
@@ -809,7 +809,7 @@ export const DECK_CONTENT = {
       id: 'who-it-serves',
       sectionTag: '08 / Who It Serves',
       tag: 'CORE • All 17 Roles + Partners',
-      headline: 'Dedicated tools for every role—from site foremen to managing directors.',
+      headline: 'Built for every role—from site foremen to directors.',
       subheadline:
         'Builtraa’s 17 built-in roles ensure each team member gets the exact workflows they need without clutter.',
       tiles: [
@@ -862,7 +862,7 @@ export const DECK_CONTENT = {
       id: 'business-model',
       sectionTag: '09 / Business Model',
       tag: 'CUSTOMER • Flexible Adoption',
-      headline: 'Adopt what your sites need today and scale as your business grows.',
+      headline: 'Start with core modules and scale as your sites grow.',
       subheadline:
         'Start with core project delivery or company-wide operations—tailored to your active sites and team structure.',
       viewTag: 'Modular Platform',
@@ -909,7 +909,7 @@ export const DECK_CONTENT = {
       id: 'proof',
       sectionTag: '10 / Product Proof',
       tag: 'CUSTOMER • Live Capabilities',
-      headline: 'See how every department stays connected from day one to handover.',
+      headline: 'Every department connected from day one to handover.',
       subheadline:
         'Explore the four core operational workflows built inside Builtraa—designed to eliminate daily jobsite bottlenecks.',
       mode: 'sales',
@@ -945,7 +945,7 @@ export const DECK_CONTENT = {
       id: 'sales-use-case-security',
       sectionTag: '11 / Use Cases & Security',
       tag: 'CUSTOMER • Real Applications + RBAC',
-      headline: 'Built for every project type—protected by role-based access control.',
+      headline: 'Built for every project with role-based access control.',
       subheadline:
         'Practical construction use cases backed by 17-role Super Admin permissions, audit trails, and Ctrl+K search.',
     },
@@ -956,7 +956,7 @@ export const DECK_CONTENT = {
       id: 'alternatives',
       sectionTag: '12 / Alternatives',
       tag: 'CORE • Today vs. Builtraa',
-      headline: 'Teams today juggle spreadsheets, WhatsApp, and disconnected point software.',
+      headline: 'Replace spreadsheets, chat apps, and disconnected tools.',
       subheadline:
         'See how Builtraa replaces fragmented tools with one connected system for site, store, HR, and hiring.',
       viewTag: 'Before & After',
@@ -992,7 +992,7 @@ export const DECK_CONTENT = {
       id: 'sales-onboarding-faq',
       sectionTag: '13 / Onboarding & FAQ',
       tag: 'CUSTOMER • Smooth Rollout',
-      headline: 'Go live without disrupting active jobsites—answers to key questions.',
+      headline: 'Go live smoothly without disrupting active jobsites.',
     },
 
     // 11. NEXT STEP (SALES - CLEAN, NO CONFIRM)

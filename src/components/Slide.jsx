@@ -33,7 +33,7 @@ export default function Slide({
 
   return (
     <section
-      className={`slide-stage relative w-full h-full min-h-[100dvh] lg:min-h-screen flex flex-col justify-between overflow-y-auto lg:overflow-hidden select-none ${bgStyles} ${className}`}
+      className={`slide-stage ${currentTrack === 'sales' ? 'sales-deck-stage' : ''} relative w-full h-full min-h-[100dvh] lg:min-h-screen flex flex-col justify-between overflow-y-auto lg:overflow-hidden select-none ${bgStyles} ${className}`}
       aria-label={`Slide ${page} of ${totalPages}`}
     >
       {/* Blueprint Grid Lines & Faint Dot Background */}
