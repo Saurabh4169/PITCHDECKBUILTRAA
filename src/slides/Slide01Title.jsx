@@ -92,9 +92,8 @@ export default function Slide01Title({
   // Word-by-word headline lines
   const headlineLines = isInvestor
     ? [
-        [{ text: 'Building', highlight: false }, { text: 'the', highlight: false }],
-        [{ text: 'Digital', highlight: true }, { text: 'Backbone', highlight: true }],
-        [{ text: 'of', highlight: false }, { text: 'Construction.', highlight: false }],
+        [{ text: 'Building', highlight: false }, { text: 'the', highlight: false }, { text: 'Digital', highlight: true }],
+        [{ text: 'Backbone', highlight: true }, { text: 'of', highlight: false }, { text: 'Construction.', highlight: false }],
       ]
     : [
         [{ text: 'Build', highlight: false }, { text: 'together,', highlight: false }],
@@ -120,15 +119,6 @@ export default function Slide01Title({
               'radial-gradient(ellipse 85% 80% at 50% 50%, black 42%, transparent 100%)',
             WebkitMaskImage:
               'radial-gradient(ellipse 85% 80% at 50% 50%, black 42%, transparent 100%)',
-          }}
-        />
-
-        {/* Soft pink radial glow behind right-side mockup */}
-        <div
-          className="hidden lg:block absolute right-[4%] top-1/2 -translate-y-1/2 w-[720px] h-[520px] rounded-full blur-[95px]"
-          style={{
-            background:
-              'radial-gradient(circle, rgba(245, 0, 79, 0.14) 0%, rgba(245, 0, 79, 0.04) 55%, transparent 75%)',
           }}
         />
 
@@ -195,7 +185,7 @@ export default function Slide01Title({
             <h1
               className="font-heading font-extrabold text-ink mb-[24px]"
               style={{
-                fontSize: 'clamp(36px, 3.4vw, 64px)',
+                fontSize: isInvestor ? 'clamp(32px, 2.8vw, 52px)' : 'clamp(36px, 3.4vw, 64px)',
                 lineHeight: 1.12,
                 letterSpacing: '-0.02em',
                 fontWeight: 800,
@@ -212,34 +202,13 @@ export default function Slide01Title({
                       {line.map((word, wIdx) => {
                         const myIndex = wordCounter++;
                         const wordDelay = shouldReduceMotion ? 0 : 0.12 + myIndex * 0.08;
-                        const wordAnimate =
-                          word.highlight && !shouldReduceMotion
-                            ? {
-                                y: '0%',
-                                opacity: 1,
-                                filter: 'blur(0px)',
-                                backgroundPosition: ['0% 50%', '100% 50%', '0% 50%'],
-                              }
-                            : { y: '0%', opacity: 1, filter: 'blur(0px)' };
+                        const wordAnimate = { y: '0%', opacity: 1, filter: 'blur(0px)' };
 
-                        const wordTransition =
-                          word.highlight && !shouldReduceMotion
-                            ? {
-                                y: { duration: 0.5, delay: wordDelay, ease: EASE },
-                                opacity: { duration: 0.5, delay: wordDelay, ease: EASE },
-                                filter: { duration: 0.5, delay: wordDelay, ease: EASE },
-                                backgroundPosition: {
-                                  duration: 5.5,
-                                  repeat: Infinity,
-                                  ease: 'linear',
-                                  delay: 1.2,
-                                },
-                              }
-                            : {
-                                duration: shouldReduceMotion ? 0 : 0.5,
-                                delay: wordDelay,
-                                ease: EASE,
-                              };
+                        const wordTransition = {
+                          duration: shouldReduceMotion ? 0 : 0.5,
+                          delay: wordDelay,
+                          ease: EASE,
+                        };
 
                         return (
                           <React.Fragment key={`${currentTrack}-w-${myIndex}`}>
@@ -254,9 +223,7 @@ export default function Slide01Title({
                                 animate={wordAnimate}
                                 transition={wordTransition}
                                 className={`inline-block ${
-                                  word.highlight
-                                    ? 'bg-gradient-to-r from-brand via-rose-400 to-brand bg-[length:200%_100%] bg-clip-text text-transparent'
-                                    : ''
+                                  word.highlight ? 'text-brand' : ''
                                 }`}
                               >
                                 {word.text}
@@ -265,21 +232,6 @@ export default function Slide01Title({
                           </React.Fragment>
                         );
                       })}
-
-                      {/* Self-drawing 4px underline beneath "Digital Backbone" only */}
-                      {isHighlightLine && isInvestor && (
-                        <motion.span
-                          aria-hidden="true"
-                          initial={shouldReduceMotion ? false : { scaleX: 0 }}
-                          animate={{ scaleX: 1 }}
-                          transition={{
-                            duration: shouldReduceMotion ? 0 : 0.55,
-                            delay: shouldReduceMotion ? 0 : 0.72,
-                            ease: EASE,
-                          }}
-                          className="absolute left-0 right-0 bottom-[0.04em] h-[4px] rounded-full bg-gradient-to-r from-brand via-rose-400 to-brand/60 origin-left"
-                        />
-                      )}
                     </span>
                   </span>
                 );
