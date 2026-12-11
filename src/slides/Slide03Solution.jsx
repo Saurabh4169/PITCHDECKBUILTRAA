@@ -138,7 +138,7 @@ export default function Slide03Solution({
         {/* Title Header + Short Inline Stats Strip */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end pb-4 border-b border-gray-200">
           <motion.div
-            className="lg:col-span-7 space-y-1.5"
+            className="lg:col-span-8 space-y-1.5"
             initial={{ opacity: 0, y: -12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4 }}
@@ -150,7 +150,7 @@ export default function Slide03Solution({
               </span>
             </div>
 
-            <h2 className="font-heading font-extrabold text-2xl sm:text-3xl md:text-[34px] text-ink leading-[1.12] tracking-tight">
+            <h2 className="font-heading font-extrabold text-xl sm:text-2xl lg:text-[21px] xl:text-[24px] lg:whitespace-nowrap text-ink leading-[1.15] tracking-tight">
               {data.headline}
             </h2>
 
@@ -162,7 +162,7 @@ export default function Slide03Solution({
           {/* Short Clean Stats (No Pink Bar) */}
           {data.stats && (
             <motion.div
-              className="lg:col-span-5 grid grid-cols-3 divide-x divide-gray-200"
+              className="lg:col-span-4 grid grid-cols-3 divide-x divide-gray-200"
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.4, delay: 0.1 }}

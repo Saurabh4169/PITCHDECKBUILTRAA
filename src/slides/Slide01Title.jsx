@@ -8,7 +8,6 @@ import {
 } from 'framer-motion';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
-import { ArrowRight, Briefcase, Sparkles } from 'lucide-react';
 
 const EASE = [0.22, 1, 0.36, 1];
 
@@ -80,13 +79,13 @@ export default function Slide01Title({
 
   const handleExploreInvestor = () => {
     if (onSelectTrack) {
-      onSelectTrack('investor', 1); // Launch Investor Deck at Slide 02
+      onSelectTrack('investor', isInvestor ? 1 : 0);
     }
   };
 
   const handleViewSales = () => {
     if (onSelectTrack) {
-      onSelectTrack('sales', 0); // Switch to Sales Deck from Page 01
+      onSelectTrack('sales', !isInvestor ? 1 : 0);
     }
   };
 
@@ -326,7 +325,7 @@ export default function Slide01Title({
               ))}
             </motion.div>
 
-            {/* Primary & Secondary Action Buttons */}
+            {/* Primary & Secondary Action Buttons (Text Only, Dynamic Active & Hover Color) */}
             <motion.div
               key={`${currentTrack}-ctas`}
               initial={shouldReduceMotion ? false : { opacity: 0, y: 12 }}
@@ -342,30 +341,26 @@ export default function Slide01Title({
                 whileHover={shouldReduceMotion ? undefined : { y: -2 }}
                 whileTap={{ scale: 0.98 }}
                 onClick={handleExploreInvestor}
-                className="group inline-flex items-center gap-2.5 px-5 py-3 rounded-full bg-brand text-white font-heading font-bold text-xs sm:text-sm tracking-wide shadow-[0_12px_28px_-8px_rgba(245,0,79,0.45)] hover:shadow-[0_16px_32px_-8px_rgba(245,0,79,0.55)] transition-shadow cursor-pointer"
+                className={`px-6 py-3 rounded-full font-heading font-bold text-xs sm:text-sm tracking-wide transition-all duration-200 cursor-pointer ${
+                  isInvestor
+                    ? 'bg-brand text-white shadow-[0_12px_28px_-8px_rgba(245,0,79,0.45)] hover:bg-rose-700'
+                    : 'bg-white text-ink border border-slate-300 hover:bg-brand hover:text-white hover:border-brand shadow-xs hover:shadow-md'
+                }`}
               >
-                <Briefcase size={15} strokeWidth={2.2} />
-                <span>Explore Investor Deck</span>
-                <ArrowRight
-                  size={15}
-                  strokeWidth={2.3}
-                  className="transition-transform duration-200 group-hover:translate-x-1"
-                />
+                Explore Investor Deck
               </motion.button>
 
               <motion.button
                 whileHover={shouldReduceMotion ? undefined : { y: -2 }}
                 whileTap={{ scale: 0.98 }}
                 onClick={handleViewSales}
-                className="group inline-flex items-center gap-2.5 px-5 py-3 rounded-full bg-white text-ink font-heading font-bold text-xs sm:text-sm tracking-wide border border-slate-300 hover:border-brand/60 hover:text-brand shadow-xs hover:shadow-md transition-all cursor-pointer"
+                className={`px-6 py-3 rounded-full font-heading font-bold text-xs sm:text-sm tracking-wide transition-all duration-200 cursor-pointer ${
+                  !isInvestor
+                    ? 'bg-brand text-white shadow-[0_12px_28px_-8px_rgba(245,0,79,0.45)] hover:bg-rose-700'
+                    : 'bg-white text-ink border border-slate-300 hover:bg-brand hover:text-white hover:border-brand shadow-xs hover:shadow-md'
+                }`}
               >
-                <Sparkles size={15} strokeWidth={2.2} className="text-brand" />
-                <span>View Sales Deck</span>
-                <ArrowRight
-                  size={15}
-                  strokeWidth={2.3}
-                  className="text-slate-400 group-hover:text-brand transition-all duration-200 group-hover:translate-x-1"
-                />
+                View Sales Deck
               </motion.button>
             </motion.div>
           </div>

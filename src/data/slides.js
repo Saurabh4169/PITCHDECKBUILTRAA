@@ -616,7 +616,7 @@ export const DECK_CONTENT = {
       id: 'solution',
       sectionTag: '03 / The Solution',
       tag: 'CORE • 52+ Live Tools',
-      headline: 'One connected platform for projects, budgets, materials, HR, and hiring.',
+      headline: 'One platform for projects, budgets, materials, HR, and hiring.',
       subheadline:
         'Replace scattered spreadsheets and chat apps with 52+ live tools—built for site engineers, storekeepers, HR, and management.',
       heroSlot: 'construction-pm-tablet',
