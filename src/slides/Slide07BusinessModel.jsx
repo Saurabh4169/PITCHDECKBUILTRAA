@@ -259,27 +259,81 @@ export default function Slide07BusinessModel({
           </div>
         </motion.div>
 
-        {/* Right: Side Card with Image */}
+        {/* Right: Clean Image-Free Customer Adoption Symbol Diagram */}
         <motion.div
           className="lg:col-span-5 flex flex-col justify-center space-y-4"
           initial={{ opacity: 0, x: 25 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.4, delay: 0.15 }}
         >
-          <div className="relative aspect-[4/3] w-full rounded-2xl overflow-hidden shadow-xl border border-gray-200 group">
-            <img
-              src="/images/commercial-building.jpg"
-              alt="Builtraa Commercial Ecosystem"
-              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/35 to-transparent pointer-events-none" />
-            <div className="absolute bottom-4 left-4 right-4 text-white space-y-1">
-              <span className="font-mono text-[9px] uppercase px-2 py-0.5 rounded-full bg-brand text-white font-bold inline-block">
-                {data.sideCard?.title}
-              </span>
-              <p className="font-sans text-xs text-white/90 leading-relaxed">
-                {data.sideCard?.desc}
-              </p>
+          <div className="rounded-3xl bg-gradient-to-b from-slate-50/80 to-white border border-gray-200/90 shadow-[0_12px_32px_rgba(15,23,42,0.05)] p-5 sm:p-6 flex flex-col items-center">
+            {/* Step 1: Start with Project Suite */}
+            <div className="w-full rounded-2xl bg-white border border-gray-200/90 px-4 py-3 shadow-xs flex items-center gap-3.5">
+              <div className="w-10 h-10 rounded-xl bg-brand/10 text-brand flex items-center justify-center flex-shrink-0">
+                <Sparkles size={19} />
+              </div>
+              <div>
+                <div className="font-heading font-bold text-sm text-ink">
+                  1. Start with Project Suite
+                </div>
+                <div className="font-mono text-[10.5px] text-gray-500">
+                  Daily Logs • Schedules • RFIs • Budgets
+                </div>
+              </div>
+            </div>
+
+            {/* Connector */}
+            <div className="flex flex-col items-center my-1.5 text-brand/70">
+              <div className="h-2.5 w-px bg-gray-300" />
+              <ArrowDown size={14} />
+            </div>
+
+            {/* Step 2: Expand to Operations */}
+            <div className="w-full rounded-2xl bg-ink text-white px-4 py-3.5 shadow-lg flex items-center gap-3.5">
+              <div className="w-10 h-10 rounded-xl bg-brand text-white flex items-center justify-center flex-shrink-0">
+                <Repeat size={19} />
+              </div>
+              <div>
+                <div className="font-heading font-bold text-sm text-white">
+                  2. Expand Across Operations
+                </div>
+                <div className="font-mono text-[10.5px] text-white/75">
+                  Procurement • GRN • HR &amp; Payroll
+                </div>
+              </div>
+            </div>
+
+            {/* Split Connector */}
+            <div className="w-full flex flex-col items-center my-1.5">
+              <div className="h-2.5 w-px bg-gray-300" />
+              <div className="w-1/2 h-2.5 border-t border-l border-r border-gray-300 rounded-t-xl" />
+            </div>
+
+            {/* Step 3: Full Company + Network */}
+            <div className="w-full grid grid-cols-2 gap-3">
+              <div className="rounded-2xl bg-white border border-gray-200/90 p-3 shadow-xs flex flex-col items-center text-center">
+                <div className="w-8 h-8 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-1.5">
+                  <Sliders size={16} />
+                </div>
+                <div className="font-heading font-bold text-xs text-ink">
+                  Admin &amp; CAD
+                </div>
+                <div className="font-mono text-[10px] text-gray-500 mt-0.5">
+                  17 Roles • Fleet • IT
+                </div>
+              </div>
+
+              <div className="rounded-2xl bg-white border border-gray-200/90 p-3 shadow-xs flex flex-col items-center text-center">
+                <div className="w-8 h-8 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center mb-1.5">
+                  <Globe size={16} />
+                </div>
+                <div className="font-heading font-bold text-xs text-ink">
+                  Builtraa Network
+                </div>
+                <div className="font-mono text-[10px] text-gray-500 mt-0.5">
+                  51 US Regions
+                </div>
+              </div>
             </div>
           </div>
 
@@ -288,9 +342,9 @@ export default function Slide07BusinessModel({
               {data.sideCard.metrics.map((m, i) => (
                 <div
                   key={i}
-                  className="bg-gray-50 border border-gray-200/90 rounded-xl p-3 text-center"
+                  className="bg-white border border-gray-200/90 shadow-xs rounded-2xl p-3 text-center"
                 >
-                  <span className="font-mono text-[10px] text-gray-500 uppercase block">
+                  <span className="font-mono text-[10px] text-gray-500 uppercase tracking-wider block">
                     {m.label}
                   </span>
                   <span className="font-heading font-bold text-xs text-brand mt-0.5 block">
@@ -298,15 +352,6 @@ export default function Slide07BusinessModel({
                   </span>
                 </div>
               ))}
-            </div>
-          )}
-
-          {!data.hideConfirmNote && (
-            <div className="bg-amber-50/70 border border-amber-200/80 rounded-xl p-3 flex items-start gap-2 text-[11px] text-amber-900">
-              <AlertCircle size={14} className="text-amber-600 flex-shrink-0 mt-0.5" />
-              <span>
-                Pricing and tier assumptions are marked for client confirmation—no unverified revenue figures are claimed.
-              </span>
             </div>
           )}
         </motion.div>
