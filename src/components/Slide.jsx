@@ -72,6 +72,7 @@ export default function Slide({
         currentTrack={currentTrack}
         onSelectTrack={onSelectTrack}
         onOpenDrawer={onOpenDrawer}
+        showTrackSelector={page === 1}
       />
 
       {/* Main Slide Content Area: Vertically Centered & Responsive */}

@@ -136,15 +136,26 @@ export function useDeck(allSlideComponents = [], componentMap = {}) {
     if (currentTrackIndex < totalSlides - 1) {
       setDirection(1);
       setCurrentTrackIndex((prev) => prev + 1);
+    } else if (currentTrack === 'investor') {
+      // After Investor Deck Page 15, seamlessly start Sales Deck from its Home Page (01)
+      setDirection(1);
+      setCurrentTrack('sales');
+      setCurrentTrackIndex(0);
     }
-  }, [currentTrackIndex, totalSlides]);
+  }, [currentTrack, currentTrackIndex, totalSlides]);
 
   const prevSlide = useCallback(() => {
     if (currentTrackIndex > 0) {
       setDirection(-1);
       setCurrentTrackIndex((prev) => prev - 1);
+    } else if (currentTrack === 'sales') {
+      // Stepping back from Sales Deck Page 01 returns to Investor Deck Page 15
+      const investorLastIdx = Math.max(0, (DECK_CONTENT.investor?.length || 15) - 1);
+      setDirection(-1);
+      setCurrentTrack('investor');
+      setCurrentTrackIndex(investorLastIdx);
     }
-  }, [currentTrackIndex]);
+  }, [currentTrack, currentTrackIndex]);
 
   // Fullscreen toggle
   const toggleFullscreen = useCallback(() => {
@@ -261,8 +272,8 @@ export function useDeck(allSlideComponents = [], componentMap = {}) {
     nextSlide,
     prevSlide,
     goToSlide,
-    hasNext: currentTrackIndex < totalSlides - 1,
-    hasPrev: currentTrackIndex > 0,
+    hasNext: currentTrackIndex < totalSlides - 1 || currentTrack === 'investor',
+    hasPrev: currentTrackIndex > 0 || currentTrack === 'sales',
     isFullscreen,
     toggleFullscreen,
     isDrawerOpen,

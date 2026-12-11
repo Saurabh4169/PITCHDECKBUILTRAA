@@ -303,7 +303,7 @@ export default function Slide01Title({
                 : 'One connected platform for site logs, procurement, HR payroll, and contractor hiring.'}
             </motion.p>
 
-            {/* Capability Chips (32px below) */}
+            {/* Capability Chips */}
             <motion.div
               key={`${currentTrack}-chips`}
               initial={shouldReduceMotion ? false : { opacity: 0, y: 12 }}
@@ -313,7 +313,7 @@ export default function Slide01Title({
                 delay: shouldReduceMotion ? 0 : 1.0,
                 ease: EASE,
               }}
-              className="flex flex-wrap items-center gap-2 mb-[32px]"
+              className="flex flex-wrap items-center gap-2"
             >
               {CAPABILITY_CHIPS.map((chip) => (
                 <span
@@ -323,45 +323,6 @@ export default function Slide01Title({
                   {chip}
                 </span>
               ))}
-            </motion.div>
-
-            {/* Primary & Secondary Action Buttons (Text Only, Dynamic Active & Hover Color) */}
-            <motion.div
-              key={`${currentTrack}-ctas`}
-              initial={shouldReduceMotion ? false : { opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{
-                duration: shouldReduceMotion ? 0 : 0.45,
-                delay: shouldReduceMotion ? 0 : 1.15,
-                ease: EASE,
-              }}
-              className="flex flex-wrap items-center gap-3.5"
-            >
-              <motion.button
-                whileHover={shouldReduceMotion ? undefined : { y: -2 }}
-                whileTap={{ scale: 0.98 }}
-                onClick={handleExploreInvestor}
-                className={`px-6 py-3 rounded-full font-heading font-bold text-xs sm:text-sm tracking-wide transition-all duration-200 cursor-pointer ${
-                  isInvestor
-                    ? 'bg-brand text-white shadow-[0_12px_28px_-8px_rgba(245,0,79,0.45)] hover:bg-rose-700'
-                    : 'bg-white text-ink border border-slate-300 hover:bg-brand hover:text-white hover:border-brand shadow-xs hover:shadow-md'
-                }`}
-              >
-                Explore Investor Deck
-              </motion.button>
-
-              <motion.button
-                whileHover={shouldReduceMotion ? undefined : { y: -2 }}
-                whileTap={{ scale: 0.98 }}
-                onClick={handleViewSales}
-                className={`px-6 py-3 rounded-full font-heading font-bold text-xs sm:text-sm tracking-wide transition-all duration-200 cursor-pointer ${
-                  !isInvestor
-                    ? 'bg-brand text-white shadow-[0_12px_28px_-8px_rgba(245,0,79,0.45)] hover:bg-rose-700'
-                    : 'bg-white text-ink border border-slate-300 hover:bg-brand hover:text-white hover:border-brand shadow-xs hover:shadow-md'
-                }`}
-              >
-                View Sales Deck
-              </motion.button>
             </motion.div>
           </div>
 

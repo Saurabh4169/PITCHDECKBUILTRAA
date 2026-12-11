@@ -12,6 +12,7 @@ export default function Header({
   currentTrack = 'all',
   onSelectTrack,
   onOpenDrawer,
+  showTrackSelector = true,
   className = '',
 }) {
   return (
@@ -33,9 +34,9 @@ export default function Header({
         />
       </div>
 
-      {/* Top Right: Executive Track Switcher */}
+      {/* Top Right: Executive Track Switcher (First Page Only) */}
       <div className="flex items-center gap-3">
-        {onSelectTrack && (
+        {showTrackSelector && onSelectTrack && (
           <AudienceSelector
             currentTrack={currentTrack}
             onSelectTrack={onSelectTrack}
